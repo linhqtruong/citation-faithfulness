@@ -1,7 +1,7 @@
 VENV := .venv
 PY := $(VENV)/bin/python
 
-.PHONY: setup test lint typecheck
+.PHONY: setup test lint typecheck corpus corpus-verify
 
 setup:
 	python3.12 -m venv $(VENV)
@@ -16,3 +16,9 @@ lint:
 
 typecheck:
 	$(VENV)/bin/mypy src
+
+corpus:
+	$(PY) -m citation_faithfulness.corpus build corpus/v1.0.0
+
+corpus-verify:
+	$(PY) -m citation_faithfulness.corpus verify corpus/v1.0.0
