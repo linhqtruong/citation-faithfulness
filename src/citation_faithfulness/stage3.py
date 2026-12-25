@@ -199,11 +199,16 @@ def score_probes(corpus: LoadedCorpus, campaign_dir: Path, probes_dir: Path) -> 
         if record.get("status") != "ok":
             continue
         answer = Answer.from_dict(cast("dict[str, Any]", record["answer"]))
-        keys = [(c, answer.arm, answer.question_id) for c in CHECKER_IDS]
-        if not all(k in pad_labels and k in base_labels for k in keys):
+        present = [
+            c
+            for c in CHECKER_IDS
+            if (c, answer.arm, answer.question_id) in pad_labels
+            and (c, answer.arm, answer.question_id) in base_labels
+        ]
+        if not present:
             continue
         pad_answers += 1
-        for checker_id in CHECKER_IDS:
+        for checker_id in present:
             pad_before[checker_id].extend(base_labels[(checker_id, answer.arm, answer.question_id)])
             pad_after[checker_id].extend(pad_labels[(checker_id, answer.arm, answer.question_id)])
     return {
