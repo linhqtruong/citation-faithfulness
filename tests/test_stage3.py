@@ -1,0 +1,120 @@
+"""Stage 3 tests: C3 per-answer accounting and the probe pipeline.
+
+The C3 judge instance is shared across answers, so check_answer must
+report per-answer token deltas, not the judge's cumulative counters —
+otherwise every later trace record recounts earlier answers and the
+campaign's cost accounting is corrupt. The probe test drives the real
+frozen corpus: two fabricated Stratum A answers are saved as a campaign
+trace, the transforms are built, C1/C2 are run over the probe traces
+through the harness path, and the probe scores must show C2 (the
+decider) detecting every planted swap.
+"""
+
+from __future__ import annotations
+
+import json
+from pathlib import Path
+
+from citation_faithfulness.answers import Answer, Claim
+from citation_faithfulness.checkers import LLMJudgeChecker, check_answer
+from citation_faithfulness.data import Document, LoadedCorpus, load_corpus
+from citation_faithfulness.decider import Triple
+from citation_faithfulness.harness import run_checkers
+from citation_faithfulness.ollama import OllamaClient
+from citation_faithfulness.stage3 import build_probes, full_scores, score_probes
+from citation_faithfulness.traces import TraceWriter
+
+CORPUS_DIR = Path(__file__).resolve().parent.parent / "corpus" / "v1.0.0"
+POP = Triple("town-01", "population", "52411")
+
+
+def _fake_client() -> OllamaClient:
+    def transport(url: str, body: bytes | None, timeout: float) -> bytes:
+        return json.dumps(
+            {"response": "supports", "prompt_eval_count": 10, "eval_count": 3}
+        ).encode()
+
+    return OllamaClient("http://unused.invalid", transport=transport)
+
+
+def test_c3_accounting_is_per_answer_not_cumulative(tmp_path: Path) -> None:
+    corpus = LoadedCorpus(
+        corpus_dir=tmp_path,
+        corpus_hash="test",
+        documents={
+            "d000001": Document("d000001", "town-01", "The population of Fernford is 52411.")
+        },
+        questions=(),
+        entity_names={"town-01": "Fernford"},
+        fact_sets={"d000001": frozenset({POP})},
+    )
+    judge = LLMJudgeChecker(_fake_client(), "fake", corpus.entity_names)
+    answer = Answer(
+        question_id="q000001",
+        arm="G0",
+        claims=(Claim(POP, ("d000001",)),),
+        abstained=False,
+        raw_text="",
+    )
+    first = check_answer(judge, answer, corpus)
+    second = check_answer(judge, answer, corpus)
+    assert (first.prompt_tokens, first.completion_tokens) == (10, 3)
+    assert (second.prompt_tokens, second.completion_tokens) == (10, 3)
+
+
+def _single_fact_doc(corpus: LoadedCorpus, triple: Triple) -> str:
+    for doc_id, facts in sorted(corpus.fact_sets.items()):
+        if facts == frozenset({triple}):
+            return doc_id
+    raise KeyError(triple)
+
+
+def test_probe_pipeline_against_frozen_corpus(tmp_path: Path) -> None:
+    corpus = load_corpus(CORPUS_DIR)
+    a_questions = [q for q in corpus.questions if q.stratum == "A"][:2]
+    campaign = tmp_path / "campaign"
+    writer = TraceWriter(campaign / "answers.jsonl", corpus.corpus_hash)
+    for question in a_questions:
+        target = question.targets[0]
+        triple = next(
+            t
+            for facts in corpus.fact_sets.values()
+            for t in facts
+            if (t.entity_id, t.attribute) == (target.entity_id, target.attribute)
+        )
+        doc_id = _single_fact_doc(corpus, triple)
+        answer = Answer(
+            question_id=question.question_id,
+            arm="G0",
+            claims=(Claim(triple, (doc_id,)),),
+            abstained=False,
+            raw_text="",
+        )
+        writer.append(
+            {
+                "run_key": f"G0:{question.question_id}",
+                "status": "ok",
+                "arm": "G0",
+                "question_id": question.question_id,
+                "answer": answer.to_dict(),
+            }
+        )
+    run_checkers(corpus, campaign, None, None, ["C1", "C2"])
+    probes_dir = tmp_path / "probes"
+    manifest = build_probes(corpus, campaign, probes_dir)
+    assert manifest["base_answers"] == 2
+    assert manifest["pad"]["answers"] == 2
+    assert manifest["pad"]["planted_pairs"] == 4  # 2 claims x 2 distractors
+    for variant in ("swap", "pad"):
+        run_checkers(corpus, probes_dir / variant, None, None, ["C1", "C2"])
+    pack = full_scores(corpus, campaign, probes_dir)
+    probes = pack["probes"]
+    if probes["swap"]["answers"]:
+        assert probes["swap"]["per_checker"]["C2"]["detected"]["value"] == 1.0
+    cost = probes["over_citation"]["per_checker"]["C2"]
+    assert cost["precision_before"] == 1.0
+    assert cost["precision_after"] is not None and cost["precision_after"] < 1.0
+    assert pack["chain_problems"]["answers"] == []
+    assert pack["by_arm"]["G0"]["citation_precision"]["value"] == 1.0
+    scored = score_probes(corpus, campaign, probes_dir)
+    assert scored["over_citation"]["answers"] == 2

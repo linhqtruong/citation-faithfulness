@@ -147,20 +147,30 @@ def check_answer(checker: Checker, answer: Answer, corpus: LoadedCorpus) -> Chec
     """Run `checker` over every claim-citation pair of `answer`.
 
     Labels align with ``answer.pairs()`` order. For C3 the result
-    carries the judge's accumulated token/latency accounting and its
-    parse-failure count.
+    carries this answer's own token/latency accounting (the delta of
+    the judge's cumulative counters over this call) and its
+    parse-failure count for this answer.
     """
+    judge = checker if isinstance(checker, LLMJudgeChecker) else None
+    base_prompt = judge.prompt_tokens if judge is not None else 0
+    base_completion = judge.completion_tokens if judge is not None else 0
+    base_latency = judge.latency_s if judge is not None else 0.0
+    base_failures = judge.parse_failures if judge is not None else 0
     labels: list[SupportLabel] = []
     for claim, doc_id in answer.pairs():
         doc = corpus.documents[doc_id]
         labels.append(checker.label(claim.triple, doc.text, corpus.fact_sets[doc_id]))
-    if isinstance(checker, LLMJudgeChecker):
+    if judge is not None:
+        # Per-answer deltas, not the judge's cumulative counters: the
+        # judge instance is shared across answers, so its raw counters
+        # would count earlier answers again in every later record and
+        # corrupt the cost accounting (Stage 3 fix at the true source).
         return CheckerResult(
             checker=checker.checker_id,
             labels=tuple(labels),
-            prompt_tokens=checker.prompt_tokens,
-            completion_tokens=checker.completion_tokens,
-            latency_s=checker.latency_s,
-            parse_failures=checker.parse_failures,
+            prompt_tokens=judge.prompt_tokens - base_prompt,
+            completion_tokens=judge.completion_tokens - base_completion,
+            latency_s=judge.latency_s - base_latency,
+            parse_failures=judge.parse_failures - base_failures,
         )
     return CheckerResult(checker=checker.checker_id, labels=tuple(labels))
