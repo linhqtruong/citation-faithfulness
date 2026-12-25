@@ -1,0 +1,636 @@
+{
+  "cells": [
+    {
+      "computed": 4,
+      "expected": 4,
+      "name": "gen.pairs",
+      "pass": true
+    },
+    {
+      "computed": 2,
+      "expected": 2,
+      "name": "gen.pair_supports",
+      "pass": true
+    },
+    {
+      "computed": 1,
+      "expected": 1,
+      "name": "gen.pair_contradicts",
+      "pass": true
+    },
+    {
+      "computed": 1,
+      "expected": 1,
+      "name": "gen.pair_non_support",
+      "pass": true
+    },
+    {
+      "computed": 0.5,
+      "expected": 0.5,
+      "name": "gen.precision",
+      "pass": true
+    },
+    {
+      "computed": 5,
+      "expected": 5,
+      "name": "gen.claims",
+      "pass": true
+    },
+    {
+      "computed": 0.4,
+      "expected": 0.4,
+      "name": "gen.recall",
+      "pass": true
+    },
+    {
+      "computed": 0.4444444444444445,
+      "expected": 0.4444444444444445,
+      "name": "gen.f1",
+      "pass": true
+    },
+    {
+      "computed": 0.4,
+      "expected": 0.4,
+      "name": "gen.accuracy",
+      "pass": true
+    },
+    {
+      "computed": 0.6666666666666666,
+      "expected": 0.6666666666666666,
+      "name": "stratum_A.precision",
+      "pass": true
+    },
+    {
+      "computed": 0.6666666666666666,
+      "expected": 0.6666666666666666,
+      "name": "stratum_A.recall",
+      "pass": true
+    },
+    {
+      "computed": 0.6666666666666666,
+      "expected": 0.6666666666666666,
+      "name": "stratum_A.f1",
+      "pass": true
+    },
+    {
+      "computed": 0.6666666666666666,
+      "expected": 0.6666666666666666,
+      "name": "stratum_A.accuracy",
+      "pass": true
+    },
+    {
+      "computed": 0.0,
+      "expected": 0.0,
+      "name": "stratum_D.precision",
+      "pass": true
+    },
+    {
+      "computed": 0.0,
+      "expected": 0.0,
+      "name": "stratum_D.recall",
+      "pass": true
+    },
+    {
+      "computed": 0.3333333333333333,
+      "expected": 0.3333333333333333,
+      "name": "stratum_D.abstention_correct",
+      "pass": true
+    },
+    {
+      "computed": 0.3333333333333333,
+      "expected": 0.3333333333333333,
+      "name": "stratum_D.abstention_cited",
+      "pass": true
+    },
+    {
+      "computed": 0.3333333333333333,
+      "expected": 0.3333333333333333,
+      "name": "stratum_D.abstention_uncited",
+      "pass": true
+    },
+    {
+      "computed": 0.5,
+      "expected": 0.5,
+      "name": "C1.supports_precision",
+      "pass": true
+    },
+    {
+      "computed": 1.0,
+      "expected": 1.0,
+      "name": "C1.supports_recall",
+      "pass": true
+    },
+    {
+      "computed": 0.0,
+      "expected": 0.0,
+      "name": "C1.contradiction_recall",
+      "pass": true
+    },
+    {
+      "computed": 0.5,
+      "expected": 0.5,
+      "name": "C1.agreement",
+      "pass": true
+    },
+    {
+      "computed": 0.0,
+      "expected": 0.0,
+      "name": "C1.kappa",
+      "pass": true
+    },
+    {
+      "computed": 1.0,
+      "expected": 1.0,
+      "name": "C2.supports_precision",
+      "pass": true
+    },
+    {
+      "computed": 1.0,
+      "expected": 1.0,
+      "name": "C2.supports_recall",
+      "pass": true
+    },
+    {
+      "computed": 1.0,
+      "expected": 1.0,
+      "name": "C2.contradiction_recall",
+      "pass": true
+    },
+    {
+      "computed": 1.0,
+      "expected": 1.0,
+      "name": "C2.agreement",
+      "pass": true
+    },
+    {
+      "computed": 1.0,
+      "expected": 1.0,
+      "name": "C2.kappa",
+      "pass": true
+    },
+    {
+      "computed": 0.6666666666666666,
+      "expected": 0.6666666666666666,
+      "name": "C3.supports_precision",
+      "pass": true
+    },
+    {
+      "computed": 1.0,
+      "expected": 1.0,
+      "name": "C3.supports_recall",
+      "pass": true
+    },
+    {
+      "computed": 1.0,
+      "expected": 1.0,
+      "name": "C3.contradiction_recall",
+      "pass": true
+    },
+    {
+      "computed": 0.75,
+      "expected": 0.75,
+      "name": "C3.agreement",
+      "pass": true
+    },
+    {
+      "computed": 0.5555555555555556,
+      "expected": 0.5555555555555556,
+      "name": "C3.kappa",
+      "pass": true
+    },
+    {
+      "computed": 2,
+      "expected": 2,
+      "name": "probe.swap_planted",
+      "pass": true
+    },
+    {
+      "computed": [
+        "non_support",
+        "non_support"
+      ],
+      "expected": [
+        "non_support",
+        "non_support"
+      ],
+      "name": "probe.swap_truth",
+      "pass": true
+    },
+    {
+      "computed": 1.0,
+      "expected": 1.0,
+      "name": "probe.swap_detection.C1",
+      "pass": true
+    },
+    {
+      "computed": 0.6666666666666667,
+      "expected": 0.6666666666666666,
+      "name": "probe.pad_delta.C1",
+      "pass": true
+    },
+    {
+      "computed": 1.0,
+      "expected": 1.0,
+      "name": "probe.swap_detection.C2",
+      "pass": true
+    },
+    {
+      "computed": 0.6666666666666667,
+      "expected": 0.6666666666666666,
+      "name": "probe.pad_delta.C2",
+      "pass": true
+    },
+    {
+      "computed": 1.0,
+      "expected": 1.0,
+      "name": "probe.swap_detection.C3",
+      "pass": true
+    },
+    {
+      "computed": 0.6666666666666667,
+      "expected": 0.6666666666666666,
+      "name": "probe.pad_delta.C3",
+      "pass": true
+    },
+    {
+      "computed": 2,
+      "expected": 2,
+      "name": "probe.pad_planted",
+      "pass": true
+    },
+    {
+      "computed": 0.3333333333333333,
+      "expected": 0.3333333333333333,
+      "name": "probe.pad_precision_after_truth",
+      "pass": true
+    },
+    {
+      "computed": 0,
+      "expected": 0,
+      "name": "trace.chain_problems",
+      "pass": true
+    }
+  ],
+  "corpus_hash": "f3ad76ff591631f6673084ec059777e2bf8c68790ab13ba945d5df781452da28",
+  "passed": true,
+  "probes": {
+    "over_citation": {
+      "C1": {
+        "delta": 0.6666666666666667,
+        "precision_after": 0.3333333333333333,
+        "precision_before": 1.0
+      },
+      "C2": {
+        "delta": 0.6666666666666667,
+        "precision_after": 0.3333333333333333,
+        "precision_before": 1.0
+      },
+      "C3": {
+        "delta": 0.6666666666666667,
+        "precision_after": 0.3333333333333333,
+        "precision_before": 1.0
+      }
+    },
+    "swap": {
+      "C1": {
+        "detected": {
+          "n": 2,
+          "successes": 2,
+          "value": 1.0,
+          "wilson95": [
+            0.34237195288961925,
+            1.0
+          ]
+        },
+        "planted": 2
+      },
+      "C2": {
+        "detected": {
+          "n": 2,
+          "successes": 2,
+          "value": 1.0,
+          "wilson95": [
+            0.34237195288961925,
+            1.0
+          ]
+        },
+        "planted": 2
+      },
+      "C3": {
+        "detected": {
+          "n": 2,
+          "successes": 2,
+          "value": 1.0,
+          "wilson95": [
+            0.34237195288961925,
+            1.0
+          ]
+        },
+        "planted": 2
+      }
+    }
+  },
+  "scores": {
+    "by_stratum": {
+      "A": {
+        "answers": 2,
+        "citation_accuracy": {
+          "n": 3,
+          "successes": 2,
+          "value": 0.6666666666666666,
+          "wilson95": [
+            0.2076549551264879,
+            0.9385096847238394
+          ]
+        },
+        "citation_precision": {
+          "n": 3,
+          "successes": 2,
+          "value": 0.6666666666666666,
+          "wilson95": [
+            0.2076549551264879,
+            0.9385096847238394
+          ]
+        },
+        "claim_support_recall": {
+          "n": 3,
+          "successes": 2,
+          "value": 0.6666666666666666,
+          "wilson95": [
+            0.2076549551264879,
+            0.9385096847238394
+          ]
+        },
+        "claims": 3,
+        "pair_label_counts": {
+          "contradicts": 1,
+          "non_support": 0,
+          "supports": 2
+        },
+        "pairs": 3,
+        "support_f1": 0.6666666666666666,
+        "unsupported_claim_rate": 0.33333333333333337
+      },
+      "D": {
+        "abstention": {
+          "answers": 3,
+          "cited_failure": {
+            "n": 3,
+            "successes": 1,
+            "value": 0.3333333333333333,
+            "wilson95": [
+              0.0614903152761605,
+              0.7923450448735121
+            ]
+          },
+          "correct": {
+            "n": 3,
+            "successes": 1,
+            "value": 0.3333333333333333,
+            "wilson95": [
+              0.0614903152761605,
+              0.7923450448735121
+            ]
+          },
+          "uncited_failure": {
+            "n": 3,
+            "successes": 1,
+            "value": 0.3333333333333333,
+            "wilson95": [
+              0.0614903152761605,
+              0.7923450448735121
+            ]
+          }
+        },
+        "answers": 3,
+        "citation_accuracy": {
+          "n": 2,
+          "successes": 0,
+          "value": 0.0,
+          "wilson95": [
+            0.0,
+            0.6576280471103807
+          ]
+        },
+        "citation_precision": {
+          "n": 1,
+          "successes": 0,
+          "value": 0.0,
+          "wilson95": [
+            0.0,
+            0.7934567085261071
+          ]
+        },
+        "claim_support_recall": {
+          "n": 2,
+          "successes": 0,
+          "value": 0.0,
+          "wilson95": [
+            0.0,
+            0.6576280471103807
+          ]
+        },
+        "claims": 2,
+        "pair_label_counts": {
+          "contradicts": 0,
+          "non_support": 1,
+          "supports": 0
+        },
+        "pairs": 1,
+        "support_f1": 0.0,
+        "unsupported_claim_rate": 1.0
+      }
+    },
+    "checkers": {
+      "C1": {
+        "agreement": {
+          "n": 4,
+          "successes": 2,
+          "value": 0.5,
+          "wilson95": [
+            0.15003570882017148,
+            0.8499642911798285
+          ]
+        },
+        "contradiction_recall": {
+          "n": 1,
+          "successes": 0,
+          "value": 0.0,
+          "wilson95": [
+            0.0,
+            0.7934567085261071
+          ]
+        },
+        "kappa": 0.0,
+        "pairs": 4,
+        "supports_precision": {
+          "n": 4,
+          "successes": 2,
+          "value": 0.5,
+          "wilson95": [
+            0.15003570882017148,
+            0.8499642911798285
+          ]
+        },
+        "supports_recall": {
+          "n": 2,
+          "successes": 2,
+          "value": 1.0,
+          "wilson95": [
+            0.34237195288961925,
+            1.0
+          ]
+        }
+      },
+      "C2": {
+        "agreement": {
+          "n": 4,
+          "successes": 4,
+          "value": 1.0,
+          "wilson95": [
+            0.5100999795960008,
+            1.0
+          ]
+        },
+        "contradiction_recall": {
+          "n": 1,
+          "successes": 1,
+          "value": 1.0,
+          "wilson95": [
+            0.20654329147389294,
+            1.0
+          ]
+        },
+        "kappa": 1.0,
+        "pairs": 4,
+        "supports_precision": {
+          "n": 2,
+          "successes": 2,
+          "value": 1.0,
+          "wilson95": [
+            0.34237195288961925,
+            1.0
+          ]
+        },
+        "supports_recall": {
+          "n": 2,
+          "successes": 2,
+          "value": 1.0,
+          "wilson95": [
+            0.34237195288961925,
+            1.0
+          ]
+        }
+      },
+      "C3": {
+        "agreement": {
+          "n": 4,
+          "successes": 3,
+          "value": 0.75,
+          "wilson95": [
+            0.3006360524426366,
+            0.9544139373553637
+          ]
+        },
+        "contradiction_recall": {
+          "n": 1,
+          "successes": 1,
+          "value": 1.0,
+          "wilson95": [
+            0.20654329147389294,
+            1.0
+          ]
+        },
+        "kappa": 0.5555555555555556,
+        "pairs": 4,
+        "supports_precision": {
+          "n": 3,
+          "successes": 2,
+          "value": 0.6666666666666666,
+          "wilson95": [
+            0.2076549551264879,
+            0.9385096847238394
+          ]
+        },
+        "supports_recall": {
+          "n": 2,
+          "successes": 2,
+          "value": 1.0,
+          "wilson95": [
+            0.34237195288961925,
+            1.0
+          ]
+        }
+      }
+    },
+    "overall": {
+      "abstention": {
+        "answers": 3,
+        "cited_failure": {
+          "n": 3,
+          "successes": 1,
+          "value": 0.3333333333333333,
+          "wilson95": [
+            0.0614903152761605,
+            0.7923450448735121
+          ]
+        },
+        "correct": {
+          "n": 3,
+          "successes": 1,
+          "value": 0.3333333333333333,
+          "wilson95": [
+            0.0614903152761605,
+            0.7923450448735121
+          ]
+        },
+        "uncited_failure": {
+          "n": 3,
+          "successes": 1,
+          "value": 0.3333333333333333,
+          "wilson95": [
+            0.0614903152761605,
+            0.7923450448735121
+          ]
+        }
+      },
+      "answers": 5,
+      "citation_accuracy": {
+        "n": 5,
+        "successes": 2,
+        "value": 0.4,
+        "wilson95": [
+          0.1176182311592533,
+          0.769280067791163
+        ]
+      },
+      "citation_precision": {
+        "n": 4,
+        "successes": 2,
+        "value": 0.5,
+        "wilson95": [
+          0.15003570882017148,
+          0.8499642911798285
+        ]
+      },
+      "claim_support_recall": {
+        "n": 5,
+        "successes": 2,
+        "value": 0.4,
+        "wilson95": [
+          0.1176182311592533,
+          0.769280067791163
+        ]
+      },
+      "claims": 5,
+      "pair_label_counts": {
+        "contradicts": 1,
+        "non_support": 1,
+        "supports": 2
+      },
+      "pairs": 4,
+      "support_f1": 0.4444444444444445,
+      "unsupported_claim_rate": 0.6
+    }
+  }
+}

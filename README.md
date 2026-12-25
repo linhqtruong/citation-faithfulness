@@ -5,10 +5,12 @@ support the claims they are attached to — measured against ground truth
 that is true **by construction**, with no model anywhere in the truth
 pipeline.
 
-**Status:** Stage 0 (light stages). Teardown, SPEC, and scaffold exist;
-the corpus, harness, and all runs are gated (SPEC §9). No results yet —
-any number in this README is a definition or a design target, never a
-measurement.
+**Status:** Stage 2 complete. Corpus v1.0.0 is frozen (SPEC §12) and
+the harness is built and proven: the Stage 2 oracle proof reproduces
+44/44 hand-computed score cells exactly from saved traces, and a
+12-item real-model plumbing proof (RTX host, digest-pinned) is saved
+under `results/stage2-plumbing-proof/`. The Stage 3 campaign remains
+gated (SPEC §9); no campaign numbers exist yet.
 
 ## What this project measures
 
@@ -164,16 +166,16 @@ src/citation_faithfulness/
     metrics.py   support precision/recall, F1, detection rates, Wilson intervals
 tests/           known-answer tests for the metrics module
 corpus/          (Stage 1) frozen corpus versions with manifests
-results/         (Stages 3-5) run artefacts and exported score packs
+results/         run artefacts and exported score packs (Stage 2 proofs; Stages 3-5 to come)
 ```
 
 ## Roadmap
 
 | Stage | Content | Gate |
 |---|---|---|
-| 0 | Teardown, SPEC, scaffold, metrics | tests green (current) |
+| 0 | Teardown, SPEC, scaffold, metrics | tests green |
 | 1 | Corpus v1.0.0 freeze | manifest verifies; leak scan clean |
-| 2 | Harness + oracle proof | scripted outputs reproduce hand-computed scores exactly |
+| 2 | Harness + oracle proof | scripted outputs reproduce hand-computed scores exactly (done: 44/44 cells) |
 | 3 | Generator campaign (G0/G1/G2 × strata A–D) | corpus hash re-verified; cells complete or recorded not_run |
 | 4 | Checker bake-off + swap/padding probes | probe labels verified by the decider before scoring |
 | 5 | Export + paper data pack | figures drawn only from committed score files |

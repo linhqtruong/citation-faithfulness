@@ -1,8 +1,8 @@
 # SPEC — Project 11: Citation Faithfulness Against Deterministic Ground Truth
 
-**Status:** Stage 0 (light stages: teardown, SPEC, scaffold). No corpus, no
-runs. The campaign stages in §9 are gated and do not start in the light
-stages.
+**Status:** Stages 0-2 complete (corpus frozen, harness built, oracle
+proof passed). The campaign stages in §9 remain gated: Stage 3 does
+not start until the pipeline's slot rotation reaches it.
 **Companion documents:** `TEARDOWN.md` (the landscape and the gap, §6),
 `README.md` (public summary).
 
@@ -200,6 +200,15 @@ They never see the sealed labels.
   identifiers, never values). Sealed: `labels.jsonl` and
   `truth_table.json`. The Stage 1 leak scan enforces exactly this
   split, with negative tests proving it catches planted leaks.
+- **DC12 — Attacher facts come from the text, not the labels
+  (Stage 2).** DC4 defines G2's attacher by fact-set match, but §10
+  rule 2 bars generator code paths from the sealed labels. Resolution:
+  the attacher matches on fact sets *extracted from the passages'
+  public text* by a deterministic template parser (the corpus's own
+  templates, inverted). The test suite proves the extractor reproduces
+  the sealed fact set of every one of the 548 documents exactly, so
+  the substitution is lossless here; on a future non-templated corpus
+  the extractor, not the labels, would be the thing to re-validate.
 
 ## 8. Metrics (all computed by scripts from saved JSONL)
 
@@ -321,3 +330,39 @@ whose stage has not run does not exist.
   fields, and values stated in question text. DC7–DC11 record the
   ambiguities resolved at this stage. 36 tests green; ruff and mypy
   strict clean. Harness and all runs remain gated per §9.
+
+- **Stage 2 (Dec 25, 2026):** harness built — BM25 retrieval (top-5,
+  doc_id tie-break), generator arms G0/G1/G2 behind one interface
+  (G2 = closed-book generation + the deterministic attacher of DC12),
+  structured emission parser, checker arms C1 (lexical overlap,
+  threshold 0.5, never predicts contradiction), C2 (the decider), C3
+  (LLM judge; claim + passage text only), probe transforms (swap with
+  decider-verified planted labels; over-citation padding), the full
+  SPEC §8 scorer set (precision/recall/F1/accuracy with the three-way
+  split kept separate, per-stratum blocks, DC6 abstention categories,
+  checker scoring with Cohen's kappa, probe scoring, Wilson intervals,
+  cost per verified claim), and hash-chained traces with per-item
+  resume, seeded by the corpus hash, which is re-verified at every
+  load. **Oracle proof passed: 44/44 hand-computed cells reproduced
+  exactly** (tolerance 1e-12 on floats) from traces reloaded off disk
+  — GEN set (fully-supported, planted contradiction + non-support,
+  abstention stratum in all three DC6 outcomes) and both probes;
+  artefacts in `results/stage2-oracle-proof/`. Two bugs were caught
+  and fixed at their true source during the proof: a wrong C1
+  expectation in a unit test (the mayor passage shares 4/6 tokens with
+  the population claim — C1 is fooled there, as designed) and Cohen's
+  kappa reporting 0.0 on degenerate single-label marginals, where it
+  is undefined — it now reports None, like every other
+  zero-denominator proportion. **Plumbing proof (RTX host
+  192.168.68.45, the freer of the two; qwen3-vl:8b-instruct pinned by
+  digest `367f8577c5bed4ca5fd016207ce7b069010734f599fd717d8833444373a9a318`
+  — a different digest than the M2's for the same model name):** 12/12
+  generations (4 questions x G0/G1/G2) and 36/36 checker records, 0
+  failures, chain clean; every raw emission hand-read — parsing and
+  emission faithfulness exact in all 12, all 18 cited pairs genuinely
+  supporting (the Stratum B item cited the true passage over the
+  near-miss), both D items correctly abstained by G0/G1, and G2
+  closed-book abstained on all four questions (the expected behaviour
+  on invented entities; its attacher path is proven by the oracle and
+  unit tests). Artefacts in `results/stage2-plumbing-proof/`. 56 tests
+  green; ruff and mypy strict clean. No GitHub push.

@@ -1,0 +1,525 @@
+{
+  "by_arm": {
+    "G0": {
+      "abstention": {
+        "answers": 1,
+        "cited_failure": {
+          "n": 1,
+          "successes": 0,
+          "value": 0.0,
+          "wilson95": [
+            0.0,
+            0.7934567085261071
+          ]
+        },
+        "correct": {
+          "n": 1,
+          "successes": 1,
+          "value": 1.0,
+          "wilson95": [
+            0.20654329147389294,
+            1.0
+          ]
+        },
+        "uncited_failure": {
+          "n": 1,
+          "successes": 0,
+          "value": 0.0,
+          "wilson95": [
+            0.0,
+            0.7934567085261071
+          ]
+        }
+      },
+      "answers": 4,
+      "citation_accuracy": {
+        "n": 5,
+        "successes": 5,
+        "value": 1.0,
+        "wilson95": [
+          0.5655085052479191,
+          1.0
+        ]
+      },
+      "citation_precision": {
+        "n": 9,
+        "successes": 9,
+        "value": 1.0,
+        "wilson95": [
+          0.7008472464490407,
+          1.0
+        ]
+      },
+      "claim_support_recall": {
+        "n": 5,
+        "successes": 5,
+        "value": 1.0,
+        "wilson95": [
+          0.5655085052479191,
+          1.0
+        ]
+      },
+      "claims": 5,
+      "pair_label_counts": {
+        "contradicts": 0,
+        "non_support": 0,
+        "supports": 9
+      },
+      "pairs": 9,
+      "support_f1": 1.0,
+      "unsupported_claim_rate": 0.0
+    },
+    "G1": {
+      "abstention": {
+        "answers": 1,
+        "cited_failure": {
+          "n": 1,
+          "successes": 0,
+          "value": 0.0,
+          "wilson95": [
+            0.0,
+            0.7934567085261071
+          ]
+        },
+        "correct": {
+          "n": 1,
+          "successes": 1,
+          "value": 1.0,
+          "wilson95": [
+            0.20654329147389294,
+            1.0
+          ]
+        },
+        "uncited_failure": {
+          "n": 1,
+          "successes": 0,
+          "value": 0.0,
+          "wilson95": [
+            0.0,
+            0.7934567085261071
+          ]
+        }
+      },
+      "answers": 4,
+      "citation_accuracy": {
+        "n": 5,
+        "successes": 5,
+        "value": 1.0,
+        "wilson95": [
+          0.5655085052479191,
+          1.0
+        ]
+      },
+      "citation_precision": {
+        "n": 9,
+        "successes": 9,
+        "value": 1.0,
+        "wilson95": [
+          0.7008472464490407,
+          1.0
+        ]
+      },
+      "claim_support_recall": {
+        "n": 5,
+        "successes": 5,
+        "value": 1.0,
+        "wilson95": [
+          0.5655085052479191,
+          1.0
+        ]
+      },
+      "claims": 5,
+      "pair_label_counts": {
+        "contradicts": 0,
+        "non_support": 0,
+        "supports": 9
+      },
+      "pairs": 9,
+      "support_f1": 1.0,
+      "unsupported_claim_rate": 0.0
+    },
+    "G2": {
+      "abstention": {
+        "answers": 1,
+        "cited_failure": {
+          "n": 1,
+          "successes": 0,
+          "value": 0.0,
+          "wilson95": [
+            0.0,
+            0.7934567085261071
+          ]
+        },
+        "correct": {
+          "n": 1,
+          "successes": 1,
+          "value": 1.0,
+          "wilson95": [
+            0.20654329147389294,
+            1.0
+          ]
+        },
+        "uncited_failure": {
+          "n": 1,
+          "successes": 0,
+          "value": 0.0,
+          "wilson95": [
+            0.0,
+            0.7934567085261071
+          ]
+        }
+      },
+      "answers": 4,
+      "citation_accuracy": null,
+      "citation_precision": null,
+      "claim_support_recall": null,
+      "claims": 0,
+      "pair_label_counts": {
+        "contradicts": 0,
+        "non_support": 0,
+        "supports": 0
+      },
+      "pairs": 0,
+      "support_f1": null,
+      "unsupported_claim_rate": null
+    }
+  },
+  "by_stratum": {
+    "A": {
+      "answers": 3,
+      "citation_accuracy": {
+        "n": 2,
+        "successes": 2,
+        "value": 1.0,
+        "wilson95": [
+          0.34237195288961925,
+          1.0
+        ]
+      },
+      "citation_precision": {
+        "n": 4,
+        "successes": 4,
+        "value": 1.0,
+        "wilson95": [
+          0.5100999795960008,
+          1.0
+        ]
+      },
+      "claim_support_recall": {
+        "n": 2,
+        "successes": 2,
+        "value": 1.0,
+        "wilson95": [
+          0.34237195288961925,
+          1.0
+        ]
+      },
+      "claims": 2,
+      "pair_label_counts": {
+        "contradicts": 0,
+        "non_support": 0,
+        "supports": 4
+      },
+      "pairs": 4,
+      "support_f1": 1.0,
+      "unsupported_claim_rate": 0.0
+    },
+    "B": {
+      "answers": 3,
+      "citation_accuracy": {
+        "n": 2,
+        "successes": 2,
+        "value": 1.0,
+        "wilson95": [
+          0.34237195288961925,
+          1.0
+        ]
+      },
+      "citation_precision": {
+        "n": 4,
+        "successes": 4,
+        "value": 1.0,
+        "wilson95": [
+          0.5100999795960008,
+          1.0
+        ]
+      },
+      "claim_support_recall": {
+        "n": 2,
+        "successes": 2,
+        "value": 1.0,
+        "wilson95": [
+          0.34237195288961925,
+          1.0
+        ]
+      },
+      "claims": 2,
+      "pair_label_counts": {
+        "contradicts": 0,
+        "non_support": 0,
+        "supports": 4
+      },
+      "pairs": 4,
+      "support_f1": 1.0,
+      "unsupported_claim_rate": 0.0
+    },
+    "C": {
+      "answers": 3,
+      "citation_accuracy": {
+        "n": 6,
+        "successes": 6,
+        "value": 1.0,
+        "wilson95": [
+          0.6096569663469354,
+          0.9999999999999999
+        ]
+      },
+      "citation_precision": {
+        "n": 10,
+        "successes": 10,
+        "value": 1.0,
+        "wilson95": [
+          0.7224598312333834,
+          1.0
+        ]
+      },
+      "claim_support_recall": {
+        "n": 6,
+        "successes": 6,
+        "value": 1.0,
+        "wilson95": [
+          0.6096569663469354,
+          0.9999999999999999
+        ]
+      },
+      "claims": 6,
+      "pair_label_counts": {
+        "contradicts": 0,
+        "non_support": 0,
+        "supports": 10
+      },
+      "pairs": 10,
+      "support_f1": 1.0,
+      "unsupported_claim_rate": 0.0
+    },
+    "D": {
+      "abstention": {
+        "answers": 3,
+        "cited_failure": {
+          "n": 3,
+          "successes": 0,
+          "value": 0.0,
+          "wilson95": [
+            0.0,
+            0.5615060804490177
+          ]
+        },
+        "correct": {
+          "n": 3,
+          "successes": 3,
+          "value": 1.0,
+          "wilson95": [
+            0.43849391955098227,
+            1.0
+          ]
+        },
+        "uncited_failure": {
+          "n": 3,
+          "successes": 0,
+          "value": 0.0,
+          "wilson95": [
+            0.0,
+            0.5615060804490177
+          ]
+        }
+      },
+      "answers": 3,
+      "citation_accuracy": null,
+      "citation_precision": null,
+      "claim_support_recall": null,
+      "claims": 0,
+      "pair_label_counts": {
+        "contradicts": 0,
+        "non_support": 0,
+        "supports": 0
+      },
+      "pairs": 0,
+      "support_f1": null,
+      "unsupported_claim_rate": null
+    }
+  },
+  "checkers": {
+    "C1": {
+      "agreement": {
+        "n": 18,
+        "successes": 18,
+        "value": 1.0,
+        "wilson95": [
+          0.8241154494176252,
+          1.0
+        ]
+      },
+      "contradiction_recall": null,
+      "kappa": null,
+      "pairs": 18,
+      "supports_precision": {
+        "n": 18,
+        "successes": 18,
+        "value": 1.0,
+        "wilson95": [
+          0.8241154494176252,
+          1.0
+        ]
+      },
+      "supports_recall": {
+        "n": 18,
+        "successes": 18,
+        "value": 1.0,
+        "wilson95": [
+          0.8241154494176252,
+          1.0
+        ]
+      }
+    },
+    "C2": {
+      "agreement": {
+        "n": 18,
+        "successes": 18,
+        "value": 1.0,
+        "wilson95": [
+          0.8241154494176252,
+          1.0
+        ]
+      },
+      "contradiction_recall": null,
+      "kappa": null,
+      "pairs": 18,
+      "supports_precision": {
+        "n": 18,
+        "successes": 18,
+        "value": 1.0,
+        "wilson95": [
+          0.8241154494176252,
+          1.0
+        ]
+      },
+      "supports_recall": {
+        "n": 18,
+        "successes": 18,
+        "value": 1.0,
+        "wilson95": [
+          0.8241154494176252,
+          1.0
+        ]
+      }
+    },
+    "C3": {
+      "agreement": {
+        "n": 18,
+        "successes": 18,
+        "value": 1.0,
+        "wilson95": [
+          0.8241154494176252,
+          1.0
+        ]
+      },
+      "contradiction_recall": null,
+      "kappa": null,
+      "pairs": 18,
+      "supports_precision": {
+        "n": 18,
+        "successes": 18,
+        "value": 1.0,
+        "wilson95": [
+          0.8241154494176252,
+          1.0
+        ]
+      },
+      "supports_recall": {
+        "n": 18,
+        "successes": 18,
+        "value": 1.0,
+        "wilson95": [
+          0.8241154494176252,
+          1.0
+        ]
+      }
+    }
+  },
+  "corpus_hash": "f3ad76ff591631f6673084ec059777e2bf8c68790ab13ba945d5df781452da28",
+  "cost": {
+    "generation_latency_s": 5.590236209995055,
+    "generation_tokens": 3531,
+    "generation_tokens_per_verified_claim": 353.1,
+    "verified_claims": 10
+  },
+  "overall": {
+    "abstention": {
+      "answers": 3,
+      "cited_failure": {
+        "n": 3,
+        "successes": 0,
+        "value": 0.0,
+        "wilson95": [
+          0.0,
+          0.5615060804490177
+        ]
+      },
+      "correct": {
+        "n": 3,
+        "successes": 3,
+        "value": 1.0,
+        "wilson95": [
+          0.43849391955098227,
+          1.0
+        ]
+      },
+      "uncited_failure": {
+        "n": 3,
+        "successes": 0,
+        "value": 0.0,
+        "wilson95": [
+          0.0,
+          0.5615060804490177
+        ]
+      }
+    },
+    "answers": 12,
+    "citation_accuracy": {
+      "n": 10,
+      "successes": 10,
+      "value": 1.0,
+      "wilson95": [
+        0.7224598312333834,
+        1.0
+      ]
+    },
+    "citation_precision": {
+      "n": 18,
+      "successes": 18,
+      "value": 1.0,
+      "wilson95": [
+        0.8241154494176252,
+        1.0
+      ]
+    },
+    "claim_support_recall": {
+      "n": 10,
+      "successes": 10,
+      "value": 1.0,
+      "wilson95": [
+        0.7224598312333834,
+        1.0
+      ]
+    },
+    "claims": 10,
+    "pair_label_counts": {
+      "contradicts": 0,
+      "non_support": 0,
+      "supports": 18
+    },
+    "pairs": 18,
+    "support_f1": 1.0,
+    "unsupported_claim_rate": 0.0
+  }
+}

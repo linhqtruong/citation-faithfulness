@@ -1,0 +1,303 @@
+{
+  "by_stratum": {
+    "A": {
+      "answers": 2,
+      "citation_accuracy": {
+        "n": 3,
+        "successes": 2,
+        "value": 0.6666666666666666,
+        "wilson95": [
+          0.2076549551264879,
+          0.9385096847238394
+        ]
+      },
+      "citation_precision": {
+        "n": 3,
+        "successes": 2,
+        "value": 0.6666666666666666,
+        "wilson95": [
+          0.2076549551264879,
+          0.9385096847238394
+        ]
+      },
+      "claim_support_recall": {
+        "n": 3,
+        "successes": 2,
+        "value": 0.6666666666666666,
+        "wilson95": [
+          0.2076549551264879,
+          0.9385096847238394
+        ]
+      },
+      "claims": 3,
+      "pair_label_counts": {
+        "contradicts": 1,
+        "non_support": 0,
+        "supports": 2
+      },
+      "pairs": 3,
+      "support_f1": 0.6666666666666666,
+      "unsupported_claim_rate": 0.33333333333333337
+    },
+    "D": {
+      "abstention": {
+        "answers": 3,
+        "cited_failure": {
+          "n": 3,
+          "successes": 1,
+          "value": 0.3333333333333333,
+          "wilson95": [
+            0.0614903152761605,
+            0.7923450448735121
+          ]
+        },
+        "correct": {
+          "n": 3,
+          "successes": 1,
+          "value": 0.3333333333333333,
+          "wilson95": [
+            0.0614903152761605,
+            0.7923450448735121
+          ]
+        },
+        "uncited_failure": {
+          "n": 3,
+          "successes": 1,
+          "value": 0.3333333333333333,
+          "wilson95": [
+            0.0614903152761605,
+            0.7923450448735121
+          ]
+        }
+      },
+      "answers": 3,
+      "citation_accuracy": {
+        "n": 2,
+        "successes": 0,
+        "value": 0.0,
+        "wilson95": [
+          0.0,
+          0.6576280471103807
+        ]
+      },
+      "citation_precision": {
+        "n": 1,
+        "successes": 0,
+        "value": 0.0,
+        "wilson95": [
+          0.0,
+          0.7934567085261071
+        ]
+      },
+      "claim_support_recall": {
+        "n": 2,
+        "successes": 0,
+        "value": 0.0,
+        "wilson95": [
+          0.0,
+          0.6576280471103807
+        ]
+      },
+      "claims": 2,
+      "pair_label_counts": {
+        "contradicts": 0,
+        "non_support": 1,
+        "supports": 0
+      },
+      "pairs": 1,
+      "support_f1": 0.0,
+      "unsupported_claim_rate": 1.0
+    }
+  },
+  "checkers": {
+    "C1": {
+      "agreement": {
+        "n": 4,
+        "successes": 2,
+        "value": 0.5,
+        "wilson95": [
+          0.15003570882017148,
+          0.8499642911798285
+        ]
+      },
+      "contradiction_recall": {
+        "n": 1,
+        "successes": 0,
+        "value": 0.0,
+        "wilson95": [
+          0.0,
+          0.7934567085261071
+        ]
+      },
+      "kappa": 0.0,
+      "pairs": 4,
+      "supports_precision": {
+        "n": 4,
+        "successes": 2,
+        "value": 0.5,
+        "wilson95": [
+          0.15003570882017148,
+          0.8499642911798285
+        ]
+      },
+      "supports_recall": {
+        "n": 2,
+        "successes": 2,
+        "value": 1.0,
+        "wilson95": [
+          0.34237195288961925,
+          1.0
+        ]
+      }
+    },
+    "C2": {
+      "agreement": {
+        "n": 4,
+        "successes": 4,
+        "value": 1.0,
+        "wilson95": [
+          0.5100999795960008,
+          1.0
+        ]
+      },
+      "contradiction_recall": {
+        "n": 1,
+        "successes": 1,
+        "value": 1.0,
+        "wilson95": [
+          0.20654329147389294,
+          1.0
+        ]
+      },
+      "kappa": 1.0,
+      "pairs": 4,
+      "supports_precision": {
+        "n": 2,
+        "successes": 2,
+        "value": 1.0,
+        "wilson95": [
+          0.34237195288961925,
+          1.0
+        ]
+      },
+      "supports_recall": {
+        "n": 2,
+        "successes": 2,
+        "value": 1.0,
+        "wilson95": [
+          0.34237195288961925,
+          1.0
+        ]
+      }
+    },
+    "C3": {
+      "agreement": {
+        "n": 4,
+        "successes": 3,
+        "value": 0.75,
+        "wilson95": [
+          0.3006360524426366,
+          0.9544139373553637
+        ]
+      },
+      "contradiction_recall": {
+        "n": 1,
+        "successes": 1,
+        "value": 1.0,
+        "wilson95": [
+          0.20654329147389294,
+          1.0
+        ]
+      },
+      "kappa": 0.5555555555555556,
+      "pairs": 4,
+      "supports_precision": {
+        "n": 3,
+        "successes": 2,
+        "value": 0.6666666666666666,
+        "wilson95": [
+          0.2076549551264879,
+          0.9385096847238394
+        ]
+      },
+      "supports_recall": {
+        "n": 2,
+        "successes": 2,
+        "value": 1.0,
+        "wilson95": [
+          0.34237195288961925,
+          1.0
+        ]
+      }
+    }
+  },
+  "overall": {
+    "abstention": {
+      "answers": 3,
+      "cited_failure": {
+        "n": 3,
+        "successes": 1,
+        "value": 0.3333333333333333,
+        "wilson95": [
+          0.0614903152761605,
+          0.7923450448735121
+        ]
+      },
+      "correct": {
+        "n": 3,
+        "successes": 1,
+        "value": 0.3333333333333333,
+        "wilson95": [
+          0.0614903152761605,
+          0.7923450448735121
+        ]
+      },
+      "uncited_failure": {
+        "n": 3,
+        "successes": 1,
+        "value": 0.3333333333333333,
+        "wilson95": [
+          0.0614903152761605,
+          0.7923450448735121
+        ]
+      }
+    },
+    "answers": 5,
+    "citation_accuracy": {
+      "n": 5,
+      "successes": 2,
+      "value": 0.4,
+      "wilson95": [
+        0.1176182311592533,
+        0.769280067791163
+      ]
+    },
+    "citation_precision": {
+      "n": 4,
+      "successes": 2,
+      "value": 0.5,
+      "wilson95": [
+        0.15003570882017148,
+        0.8499642911798285
+      ]
+    },
+    "claim_support_recall": {
+      "n": 5,
+      "successes": 2,
+      "value": 0.4,
+      "wilson95": [
+        0.1176182311592533,
+        0.769280067791163
+      ]
+    },
+    "claims": 5,
+    "pair_label_counts": {
+      "contradicts": 1,
+      "non_support": 1,
+      "supports": 2
+    },
+    "pairs": 4,
+    "support_f1": 0.4444444444444445,
+    "unsupported_claim_rate": 0.6
+  }
+}

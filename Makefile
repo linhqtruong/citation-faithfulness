@@ -1,7 +1,7 @@
 VENV := .venv
 PY := $(VENV)/bin/python
 
-.PHONY: setup test lint typecheck corpus corpus-verify
+.PHONY: setup test lint typecheck corpus corpus-verify oracle
 
 setup:
 	python3.12 -m venv $(VENV)
@@ -22,3 +22,6 @@ corpus:
 
 corpus-verify:
 	$(PY) -m citation_faithfulness.corpus verify corpus/v1.0.0
+
+oracle:
+	$(PY) -m citation_faithfulness.harness oracle
