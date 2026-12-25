@@ -127,6 +127,8 @@ def test_kappa_hand_computed() -> None:
     assert cohens_kappa([s, s, c, n], [s, s, c, s]) == pytest.approx(5 / 9)
     assert cohens_kappa([s, s, c, n], [s, s, s, s]) == pytest.approx(0.0)
     assert cohens_kappa([s, s, c, n], [s, s, c, n]) == pytest.approx(1.0)
+    # Degenerate marginals (one label only): undefined, never 0.0.
+    assert cohens_kappa([s, s], [s, s]) is None
 
 
 def test_checker_block_hand_computed() -> None:

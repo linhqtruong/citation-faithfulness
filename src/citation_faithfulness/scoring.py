@@ -141,11 +141,15 @@ def aggregate_by_stratum(scores: Sequence[AnswerScore]) -> dict[str, Any]:
     return {stratum: aggregate(group) for stratum, group in sorted(strata.items())}
 
 
-def cohens_kappa(truth: Sequence[SupportLabel], predicted: Sequence[SupportLabel]) -> float:
+def cohens_kappa(truth: Sequence[SupportLabel], predicted: Sequence[SupportLabel]) -> float | None:
     """Cohen's kappa between two aligned three-way label sequences.
 
-    Returns 0.0 when the expected agreement is 1.0 (degenerate
-    marginals), the standard convention for an undefined ratio.
+    Returns None when the expected agreement is 1.0 (degenerate
+    marginals: a single label on both sides), where kappa is an
+    undefined 0/0 ratio; reporting 0.0 there would read as "no
+    agreement beyond chance" next to a perfect agreement rate, so the
+    study reports it as undefined, like every other zero-denominator
+    proportion.
     """
     if len(truth) != len(predicted) or not truth:
         raise ValueError("kappa needs two non-empty aligned sequences")
@@ -158,7 +162,7 @@ def cohens_kappa(truth: Sequence[SupportLabel], predicted: Sequence[SupportLabel
             sum(1 for p in predicted if p == label) / n
         )
     if expected == 1.0:
-        return 0.0
+        return None
     return (observed - expected) / (1.0 - expected)
 
 
