@@ -173,6 +173,33 @@ They never see the sealed labels.
   claim-free answer also counts). A cited claim is a failure; an
   *uncited* factual claim is a separate, named failure category
   (unsupported-by-omission), not silently merged with either.
+- **DC7 — Control entities named (Stage 1).** Section 3 left the three
+  control entities unnamed; they are `town-01`, `company-01`, and
+  `product-01` (the Project 10 convention). Controls are excluded from
+  near-miss designation; Stratum A may still target them and flags
+  those questions `control: true`.
+- **DC8 — Stratum A arithmetic (Stage 1).** With 80 near-miss pairs,
+  only 100 of the 180 pairs are trap-free, so Stratum A's target of
+  120 questions is met as 100 direct questions (one per trap-free
+  pair) plus paraphrase forms for 20 seeded-sample pairs. Stratum B is
+  exactly one question per designated near-miss pair.
+- **DC9 — Values are canonical strings (Stage 1).** Every value in the
+  truth table, labels, and document text is the same string (no
+  numeric types, no thousands separators), so decider equality is
+  exact and rendering can never drift from the labelled value.
+- **DC10 — Near-name traps are structural (Stage 1).** Section 3's
+  near-miss documents are the wrong-value kind. Wrong-entity and
+  near-name traps need no separate document kind: entity names are
+  constructed with near-name pairs inside each kind (Fernford/
+  Fernfield, Corvane/Corvale, the Pulse and Juniper products, the
+  Lindqvist people — 7 pairs, recorded in `truth_table.json`), and
+  the same-attribute documents of a near-name neighbour are exactly
+  the material the swap probe and Stratum B retrieval surface.
+- **DC11 — Public vs sealed files (Stage 1).** Public: `documents.jsonl`
+  (doc_id, entity_id, text only) and `questions.jsonl` (target
+  identifiers, never values). Sealed: `labels.jsonl` and
+  `truth_table.json`. The Stage 1 leak scan enforces exactly this
+  split, with negative tests proving it catches planted leaks.
 
 ## 8. Metrics (all computed by scripts from saved JSONL)
 
@@ -278,3 +305,19 @@ whose stage has not run does not exist.
   (package, metrics module with known-answer tests, README with
   architecture + UML diagrams), first commits. Corpus, harness, and all
   runs remain gated per §9.
+- **Stage 1 (Dec 25, 2026):** corpus v1.0.0 frozen — 36 entities, 180
+  facts, 548 documents (360 single-fact in two surface forms, 36
+  profiles, 72 distractors, 80 near-miss), 320 questions (A 120, B 80,
+  C 60, D 60), 7 near-name pairs; manifest corpus_hash
+  `f3ad76ff591631f6673084ec059777e2bf8c68790ab13ba945d5df781452da28`.
+  Rebuild from seed 20261225 reproduces every artefact byte-for-byte
+  (test-proven). The structured decider (`decider.py`, truth mechanism
+  and checker C2) passes a 13-case hand-computed battery covering
+  support / contradiction / non-support incl. the near-miss asymmetry
+  (a near-miss passage supports a false claim and contradicts a true
+  one) and the near-name rule (a neighbour's passage never supports,
+  even at equal value). Leak scan clean on the frozen corpus; negative
+  tests prove it catches planted label fields, trap tokens, answer
+  fields, and values stated in question text. DC7–DC11 record the
+  ambiguities resolved at this stage. 36 tests green; ruff and mypy
+  strict clean. Harness and all runs remain gated per §9.
