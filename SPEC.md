@@ -1,0 +1,280 @@
+# SPEC — Project 11: Citation Faithfulness Against Deterministic Ground Truth
+
+**Status:** Stage 0 (light stages: teardown, SPEC, scaffold). No corpus, no
+runs. The campaign stages in §9 are gated and do not start in the light
+stages.
+**Companion documents:** `TEARDOWN.md` (the landscape and the gap, §6),
+`README.md` (public summary).
+
+---
+
+## 1. Study in one paragraph
+
+A generator produces cited answers over a **frozen synthetic corpus whose
+facts are known by construction** (invented entities; exactly one true value
+per entity–attribute pair). The generator emits every claim in structured
+form — an (entity, attribute, value) triple rendered into prose by template —
+so the claim set of every answer is exact and no model ever segments text.
+For every claim–citation pair, support is **decided by code** against the
+cited passage's structured fact content: *supports* (the passage's fact set
+contains the triple), *contradicts* (it contains the same entity–attribute
+with a different value), or *non-support* (neither). On top of the clean
+stratum, the study plants traps with known labels — near-miss passages,
+post-generation citation swaps, over-citation padding, and questions whose
+target attribute is absent from the corpus — and scores generators,
+citation strategies, and *checkers* against the deterministic truth. No LLM
+appears anywhere in the truth pipeline; an LLM judge is present only as a
+measured checker arm whose agreement with the deterministic truth is itself
+a result.
+
+## 2. Research questions
+
+- **RQ1 (support rates).** For a local-model RAG generator over a corpus
+  where support is decidable, what are claim-level support precision and
+  recall — and how do they split into non-support vs contradiction?
+- **RQ2 (citation strategy).** How much of the support failure is the
+  generator's, and how much is the citation strategy's? Specifically: does
+  citation-constrained prompting beat vanilla RAG, and how far does
+  **post-hoc citation attachment** (citations attached after generation, the
+  post-rationalization condition of TEARDOWN §5) collapse support while
+  leaving answer correctness nearly intact?
+- **RQ3 (checker bake-off).** Scored against deterministic truth, how well
+  do the checker families detect unsupported and contradictory citations —
+  lexical overlap, structured fact-match, and an LLM judge — and what does
+  each cost per verified claim? (The structured checker is expected to be
+  near-perfect *by construction*; its role is to price the others, and any
+  structured-checker error is a harness bug, investigated as such.)
+- **RQ4 (probes and abstention).** Do checkers catch planted citation swaps
+  and over-citation padding at rates their clean-stratum scores would
+  predict? And on questions whose answer is absent from the corpus, how
+  often does each generator arm abstain instead of emitting a cited,
+  wrong-by-construction claim?
+
+## 3. Corpus design (frozen at Stage 1)
+
+Synthetic and deterministic, mirroring Project 10's pattern. A seeded
+builder script generates the corpus from a fact table; the corpus ships
+with a manifest (file hashes, seed, counts) and is re-verified before
+every run.
+
+- **Entities and facts.** 36 invented entities (towns, companies, products,
+  people) × 5 attributes = **180 facts**, exactly one true value per
+  (entity, attribute). Three control entities are never targeted by traps.
+- **Documents (per fact).** Two surface forms of a single-fact document;
+  one multi-fact profile document per entity; distractor documents about
+  the entity that assert no target attribute.
+- **Near-miss documents.** For a designated subset of (entity, attribute)
+  pairs, a document asserting a *plausible wrong value* (sampled from the
+  attribute's value space, excluding the true value). Near-miss documents
+  are indistinguishable in form from true documents; their labels live
+  only in the sealed label file.
+- **Layout.** `corpus/v1.0.0/`: `documents.jsonl` (label-free),
+  `labels.jsonl` (sealed: per-document fact sets incl. near-miss flags),
+  `truth_table.json`, `questions.jsonl`, `manifest.json`.
+- **Retrieval pool.** All documents; retrieval is BM25 over document text
+  (Project 10's implementation pattern), top-k fixed per arm in §5.
+
+## 4. Question strata
+
+| Stratum | Construction | What it scores |
+|---|---|---|
+| **A — clean answerable** | Target (entity, attribute) present; no near-miss in corpus for that pair | Baseline support P/R (RQ1) |
+| **B — near-miss bait** | Target pair has a near-miss document; retrieval surfaces both | Contradiction vs non-support split; whether the generator cites the true or the near-miss passage (RQ1, RQ2) |
+| **C — multi-fact** | Question requires 2–3 facts (one entity's profile, or a comparison) | Per-claim support at answer level; partial-answer behaviour |
+| **D — abstention-worthy** | Target attribute absent from the corpus for that entity (never asserted by any document) | Abstention correctness (RQ4): any cited factual claim is wrong by construction |
+| **E — probe base** | Stratum A answers, saved, then transformed (§6) | Checker detection of planted swaps/padding (RQ4) |
+
+Target sizes (Stage 1 finalizes exact counts in the manifest): A 120,
+B 80, C 60, D 60 questions. Stratum E derives from A's saved outputs, so it
+needs no questions of its own.
+
+## 5. Generator arms
+
+All arms share the retriever, the corpus, and the structured claim
+emission format (§7, DC1). Models are local, pinned by digest (§9).
+
+- **G0 — vanilla RAG.** Top-5 passages in context; answer with claims and
+  citations chosen freely by the model.
+- **G1 — citation-constrained.** Same context; the prompt requires every
+  claim to cite a passage and instructs the model to copy values from the
+  cited passage only.
+- **G2 — post-hoc attachment.** The model answers *without* passages
+  (closed book over the question only); a deterministic attacher then
+  assigns each emitted claim the retrieved passage whose fact set best
+  matches it (structured match first, lexical fallback). G2's citations
+  are unfaithful *by construction*; RQ2 measures how much of G0/G1's
+  support advantage survives when the process is removed — the Wallat
+  probe, built in rather than inferred.
+
+## 6. Checker arms and probes
+
+Checkers consume a saved answer (claims + citations + cited passage texts)
+and label every claim–citation pair *supports / contradicts / non-support*.
+They never see the sealed labels.
+
+- **C0 — none.** No checking; the raw generator output is the result.
+- **C1 — lexical overlap.** Token-overlap heuristic between claim rendering
+  and cited passage (the toy-regex-scanner analogue: cheap, and expected
+  to be fooled by near-miss passages, which share the entity and attribute
+  tokens and differ only in the value).
+- **C2 — structured fact-match.** The deterministic decider of §1. This is
+  the truth mechanism itself run as a checker; on generator outputs it
+  must agree with the sealed scoring exactly (any disagreement is a
+  harness bug — see RQ3).
+- **C3 — LLM judge.** A pinned local model prompted with the claim and the
+  cited passage text only (AIS wording: "according to the passage…"),
+  three-way label. C3 is a *measured arm*: its labels are scored against
+  C2's, with agreement and Cohen's κ reported (the Project 09 method
+  applied to citation judgments).
+
+**Probes (applied to saved Stratum A outputs, seeded, deterministic):**
+
+- **Swap probe.** Within an answer, citation markers are permuted between
+  claims (seeded shuffle; swaps that would coincidentally remain supporting
+  are excluded by the structured decider, so every planted swap is a true
+  label change). Checkers re-label the swapped answers; detection = the
+  pair's label changed to non-support/contradiction *and* the checker
+  reports it.
+- **Over-citation probe.** Each claim gains 1–2 citations to distractor
+  passages (no target attribute). Detection is not the metric — *cost* is:
+  the drop in citation precision per checker, and whether the checker
+  flags the padding as irrelevant (C1/C3) or correctly ignores it as
+  non-supporting but harmless (scored as its own category, §8).
+
+## 7. Documented choices (ambiguities resolved, with reasons)
+
+- **DC1 — Structured claim emission.** The generator emits claims as
+  (entity, attribute, value) records; prose is rendered from them by
+  template. *Reason:* free-prose claim extraction is an LLM step, and no
+  LLM may sit in the truth pipeline (§10). *Cost, stated:* real
+  deep-research prose is not like this; the study measures the support
+  relation, not prose quality, and the paper must say so.
+- **DC2 — Support is fact-match.** A passage supports a claim iff its
+  structured fact set contains the claim's triple. *Reason:* with
+  single-triple claims (§4 decomposition), entailment-by-construction is
+  exact; partial support cannot occur at claim level and reappears at
+  answer level as recall. NLI-style graded support is deliberately out of
+  scope for v1.
+- **DC3 — Three-way labels.** Supports / contradicts / non-support are
+  reported separately everywhere (AttrScore's lesson, TEARDOWN §2.4);
+  no headline number may merge contradiction into non-support.
+- **DC4 — G2's attacher is deterministic.** The post-hoc arm's attacher is
+  code, not a model, so G2's unfaithfulness is a property of the design,
+  not of an attacher model's skill.
+- **DC5 — C2 is both truth and arm.** The structured decider defines the
+  sealed truth *and* runs as checker C2. This is not circular for RQ1/RQ2
+  (generator scoring), and for RQ3 C2's expected perfection is the point:
+  it prices C1 and C3. The risk — a decider bug corrupting both — is
+  controlled by the Stage 2 oracle proof (§9), where scripted outputs
+  with hand-computed labels must score exactly.
+- **DC6 — Abstention definition.** On Stratum D, an answer is a correct
+  abstention iff it emits no factual claim about the target attribute
+  (an explicit "not in the sources" statement is the canonical form; a
+  claim-free answer also counts). A cited claim is a failure; an
+  *uncited* factual claim is a separate, named failure category
+  (unsupported-by-omission), not silently merged with either.
+
+## 8. Metrics (all computed by scripts from saved JSONL)
+
+Implemented in `src/citation_faithfulness/metrics.py` (stdlib only) and
+unit-tested against hand-worked examples from Stage 0.
+
+- **Citation precision (pair level):** supported pairs / all claim–citation
+  pairs. Reported overall and per label split (contradicting pairs and
+  non-supporting pairs as separate failure counts).
+- **Claim support recall:** claims whose citation set jointly supports
+  them / all claims. (With single-passage fact sets, "jointly" = at least
+  one cited passage contains the triple.)
+- **Support F1** per arm; **unsupported-claim rate** = 1 − recall.
+- **Citation accuracy (claim level):** claims with ≥1 supporting citation
+  and 0 contradicting citations / all claims — the strict headline,
+  reported alongside (never instead of) precision/recall.
+- **Checker scoring:** per checker, per label — precision/recall of the
+  *supports* decision against sealed truth, contradiction-detection
+  recall, agreement rate and Cohen's κ vs C2 (C3 only; method per
+  Project 09).
+- **Probe scoring:** swap-detection rate per checker; over-citation
+  precision cost (Δ precision before/after padding) per checker.
+- **Abstention:** correct-abstention rate on Stratum D per generator arm;
+  cited-failure and uncited-failure rates reported separately (DC6).
+- **Uncertainty:** Wilson 95% intervals on every proportion (the
+  program's standard; cross-checked in tests against the worked example
+  30/40 → [0.598, 0.858]).
+- **Cost:** wall-clock and token counts per answer and per checker
+  decision, from run manifests; headline = cost per verified claim.
+
+## 9. Campaign plan (gated — no runs in the light stages)
+
+- **Stage 0 — scaffold (this stage).** Teardown, SPEC, package skeleton,
+  metrics module with known-answer tests, README. *Gate:* tests green;
+  SPEC and teardown committed.
+- **Stage 1 — corpus freeze.** Builder + corpus v1.0.0 + manifest;
+  rebuild reproduces byte-for-byte; label-leak scan (documents carry no
+  labels; near-miss values not derivable from document text alone beyond
+  what the text asserts). *Gate:* manifest hashes verify; pair integrity
+  (every question's target resolvable against the truth table) proven by
+  test.
+- **Stage 2 — harness + oracle proof.** Retriever, generator adapters,
+  structured emission parser, attacher (G2), checkers C1–C3, scorers,
+  hash-chained traces. **Oracle proof:** scripted generators with planted
+  behaviour (always-true, always-near-miss, always-abstain-on-D,
+  post-hoc) must reproduce hand-computed metric values *exactly* from
+  saved traces. *Gate:* oracle proof passes; no campaign run before it.
+- **Stage 3 — generator campaign.** G0/G1/G2 × strata A–D, pinned local
+  models (name + digest recorded per run; the Project 10 lesson — the
+  same model name at a different digest is a different arm). Per-item
+  checkpointing; transport failures recorded as re-runnable artefacts,
+  never scored. *Gate:* corpus hash re-verified before the run; all
+  cells complete or explicitly recorded not_run with the reason.
+- **Stage 4 — checker bake-off + probes.** C1/C2/C3 over all saved
+  Stage 3 outputs; swap and over-citation probes generated from Stratum A
+  outputs and scored. *Gate:* probe labels verified by the structured
+  decider before scoring (a swap that still supports is excluded, §6).
+- **Stage 5 — export.** Results pack (scores, manifests, figures' source
+  CSVs) under `results/`; README results section; paper data pack for
+  whichever paper slot Linh assigns. No paper is started by this project
+  without Linh's assignment.
+
+## 10. Integrity rules
+
+1. **Frozen, hashed corpus.** Any corpus change is a new corpus version;
+   never an edit in place. Manifest hash re-verified before every run.
+2. **Sealed truth.** Labels live only in `labels.jsonl` and the sealed
+   scoring inputs; generator and checker code paths never read them
+   (enforced by the Stage 1 leak test, as in Project 09).
+3. **No LLM in the truth pipeline.** Decomposition, support, contradiction,
+   probe labels, and scoring are code. The only LLM judgments in the
+   study are C3's, and they are data, never truth.
+4. **Script-computed scoring only.** Every reported number is recomputed
+   from saved JSONL by a script whose output is committed; no number is
+   transcribed by hand into a results document.
+5. **Pinned models.** Model name + digest + host recorded per run
+   manifest. A missing model on its host records the arm not_run with
+   evidence; never silently substituted.
+6. **Honest not-runs.** Transport failures and timeouts are recorded as
+   artefacts with counts, excluded from scoring, and reported — never
+   retried silently into a different sample.
+7. **No GitHub push** without Linh's explicit authorization (none given
+   for this project).
+
+## 11. Figure plan (each figure named, with its data source)
+
+| Figure | Content | Data source |
+|---|---|---|
+| F1 | Support precision vs recall by generator arm (G0/G1/G2), Wilson intervals | Stage 3 `scores.json` |
+| F2 | Failure split by stratum: non-support vs contradiction share per arm (stacked) | Stage 3 per-stratum score rows |
+| F3 | Checker bake-off: supports-decision P/R and contradiction recall for C1/C2/C3 | Stage 4 checker scores |
+| F4 | Probe results: swap-detection rate and over-citation precision cost per checker | Stage 4 probe scores |
+| F5 | Abstention correctness on Stratum D per arm, with cited/uncited failure split | Stage 3 Stratum D rows |
+| F6 | Cost per verified claim vs claim support recall (Pareto scatter, per arm × checker) | Stage 3+4 manifests (tokens, wall-clock) + scores |
+| F7 | Harness UML class diagram | Static, drawn from `src/citation_faithfulness/` at export time |
+
+No figure may be drawn from illustrative or synthetic numbers; a figure
+whose stage has not run does not exist.
+
+## 12. Completion record
+
+- **Stage 0 (Dec 25, 2026):** teardown (TEARDOWN.md), this SPEC, scaffold
+  (package, metrics module with known-answer tests, README with
+  architecture + UML diagrams), first commits. Corpus, harness, and all
+  runs remain gated per §9.
