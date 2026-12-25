@@ -139,6 +139,9 @@ def run_checkers(
 
     C3 needs a model: its digest is resolved first, and a missing
     model records C3 not_run with tags evidence while C1/C2 proceed.
+    A transport failure on an item records a model_failure artefact
+    for that item (excluded from scoring, re-runnable on resume);
+    non-transport exceptions are bugs and propagate.
     """
     answers = [
         Answer.from_dict(cast("dict[str, Any]", r["answer"]))
@@ -148,7 +151,7 @@ def run_checkers(
     writer = TraceWriter(out_dir / "checkers.jsonl", corpus.corpus_hash)
     existing = {str(r["run_key"]): r for r in load_traces(out_dir / "checkers.jsonl")}
     ok_keys = {k for k, r in existing.items() if r.get("status") == "ok"}
-    summary: dict[str, Any] = {"completed": 0, "skipped": 0, "not_run": {}}
+    summary: dict[str, Any] = {"completed": 0, "skipped": 0, "not_run": {}, "failures": []}
     checkers: dict[str, Any] = {
         "C1": LexicalChecker(corpus.entity_names),
         "C2": StructuredChecker(),
@@ -176,7 +179,20 @@ def run_checkers(
             if run_key in ok_keys:
                 summary["skipped"] += 1
                 continue
-            result = check_answer(checker, answer, corpus)
+            try:
+                result = check_answer(checker, answer, corpus)
+            except OSError as exc:  # transport failure (C3): artefact
+                record = {
+                    "run_key": run_key,
+                    "status": "model_failure",
+                    "checker": checker_id,
+                    "arm": answer.arm,
+                    "question_id": answer.question_id,
+                    "error": f"{type(exc).__name__}: {exc}",
+                }
+                writer.append(record)
+                summary.setdefault("failures", []).append(record)
+                continue
             writer.append(
                 {
                     "run_key": run_key,

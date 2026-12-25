@@ -241,6 +241,8 @@ def full_scores(
         if r.get("status") == "ok"
     ]
     failures = [r for r in answer_records if r.get("status") == "model_failure"]
+    ok_keys = {str(r["run_key"]) for r in answer_records if r.get("status") == "ok"}
+    still_failing = [r for r in failures if str(r.get("run_key")) not in ok_keys]
     scores = [score_answer(a, corpus.question(a.question_id), corpus.fact_sets) for a in answers]
     by_arm = {
         arm: aggregate([s for s in scores if s.arm == arm])
@@ -302,13 +304,14 @@ def full_scores(
     pack: dict[str, Any] = {
         "corpus_hash": corpus.corpus_hash,
         "answers_scored": len(answers),
+        "generation_failure_artefacts": len(failures),
         "generation_failures": [
             {
                 "run_key": r.get("run_key"),
                 "error": r.get("error"),
                 "latency_s": r.get("latency_s"),
             }
-            for r in failures
+            for r in still_failing
         ],
         "overall": aggregate(scores),
         "by_arm": by_arm,
@@ -364,7 +367,9 @@ def render_results_md(pack: dict[str, Any], header: dict[str, Any]) -> str:
         f"Generator and judge: {header.get('model')} on {header.get('host')}, "
         f"digest `{header.get('digest')}`, temperature 0.",
         f"Answers scored: {pack['answers_scored']}; generation transport/parse "
-        f"failures recorded as artefacts and excluded: {len(pack['generation_failures'])}.",
+        f"failure artefacts recorded and excluded: "
+        f"{pack.get('generation_failure_artefacts', len(pack['generation_failures']))} "
+        f"({len(pack['generation_failures'])} items never completed).",
         "Every number below is script-computed from the saved traces by "
         "`stage3.py report` (SPEC section 10, rule 4).",
         "",

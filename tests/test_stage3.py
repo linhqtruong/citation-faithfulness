@@ -118,3 +118,46 @@ def test_probe_pipeline_against_frozen_corpus(tmp_path: Path) -> None:
     assert pack["by_arm"]["G0"]["citation_precision"]["value"] == 1.0
     scored = score_probes(corpus, campaign, probes_dir)
     assert scored["over_citation"]["answers"] == 2
+
+
+def test_checker_transport_failure_is_an_artefact_not_a_crash(tmp_path: Path) -> None:
+    import urllib.error
+
+    def transport(url: str, body: bytes | None, timeout: float) -> bytes:
+        if url.endswith("/api/tags"):
+            return json.dumps({"models": [{"name": "fake", "digest": "abc123"}]}).encode()
+        raise urllib.error.URLError("No route to host")
+
+    corpus = load_corpus(CORPUS_DIR)
+    campaign = tmp_path / "campaign"
+    writer = TraceWriter(campaign / "answers.jsonl", corpus.corpus_hash)
+    question = corpus.questions[0]
+    target = question.targets[0]
+    triple = next(
+        t
+        for facts in corpus.fact_sets.values()
+        for t in facts
+        if (t.entity_id, t.attribute) == (target.entity_id, target.attribute)
+    )
+    doc_id = _single_fact_doc(corpus, triple)
+    answer = Answer(
+        question_id=question.question_id,
+        arm="G0",
+        claims=(Claim(triple, (doc_id,)),),
+        abstained=False,
+        raw_text="",
+    )
+    writer.append(
+        {
+            "run_key": f"G0:{question.question_id}",
+            "status": "ok",
+            "arm": "G0",
+            "question_id": question.question_id,
+            "answer": answer.to_dict(),
+        }
+    )
+    client = OllamaClient("http://unused.invalid", transport=transport)
+    summary = run_checkers(corpus, campaign, client, "fake", ["C1", "C2", "C3"])
+    assert summary["completed"] == 2  # C1 and C2 finished
+    assert len(summary["failures"]) == 1  # C3 recorded, not raised
+    assert summary["failures"][0]["checker"] == "C3"

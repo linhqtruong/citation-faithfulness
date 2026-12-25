@@ -1,0 +1,9 @@
+captured: 2026-12-25T23:42:16Z
+--- /api/ps ---
+{"models":[{"name":"qwen3-vl:8b-instruct","model":"qwen3-vl:8b-instruct","size":10313227304,"digest":"367f8577c5bed4ca5fd016207ce7b069010734f599fd717d8833444373a9a318","details":{"parent_model":"","format":"gguf","family":"qwen3vl","families":["qwen3vl","clip"],"parameter_size":"8.2B","quantization_level":"Q4_K_M"},"expires_at":"2026-12-26T16:35:06.1682335-07:00","size_vram":10313227304,"context_length":32768,"runner":"llamacpp"}]}
+--- /api/tags (name+digest) ---
+qwen3:14b bdbd181c33f2ed1b31c972991882db3cf4d192569092138a7d29e973cd9debe8
+qwen3-vl:8b-instruct 367f8577c5bed4ca5fd016207ce7b069010734f599fd717d8833444373a9a318
+qwen3-coder-ua:latest dc3ab95b801333423c5f8e153c5e946679a0aa8c24892f661268150093188df9
+qwen3-coder:30b 06c1097efce0431c2045fe7b2e5108366e43bee1b4603a7aded8f21689e90bca
+qwen2.5-coder:14b 9ec8897f747e246e970bc5cfdda85d22f1123dc2e3d34978a010a75968716849
