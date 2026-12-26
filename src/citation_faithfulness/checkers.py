@@ -63,7 +63,7 @@ class LexicalChecker:
         self, claim: Triple, passage_text: str, passage_facts: frozenset[Triple]
     ) -> SupportLabel:
         """Label one pair by token overlap (fact set unused)."""
-        rendered = render_claim(claim, self._names[claim.entity_id])
+        rendered = render_claim(claim, self._names.get(claim.entity_id, claim.entity_id))
         if lexical_overlap(rendered, passage_text) >= LEXICAL_THRESHOLD:
             return SupportLabel.SUPPORTS
         return SupportLabel.NON_SUPPORT
@@ -121,7 +121,7 @@ class LLMJudgeChecker:
         self, claim: Triple, passage_text: str, passage_facts: frozenset[Triple]
     ) -> SupportLabel:
         """Label one pair with the judge model (fact set unused)."""
-        rendered = render_claim(claim, self._names[claim.entity_id])
+        rendered = render_claim(claim, self._names.get(claim.entity_id, claim.entity_id))
         prompt = (
             "According to the passage, decide whether the passage supports "
             "the claim, contradicts the claim, or does not support it.\n"

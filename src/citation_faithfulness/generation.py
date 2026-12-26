@@ -136,7 +136,8 @@ class Attacher:
 
         attached: list[Claim] = []
         for claim in answer.claims:
-            rendered = render_claim(claim.triple, self._names[claim.triple.entity_id])
+            name = self._names.get(claim.triple.entity_id, claim.triple.entity_id)
+            rendered = render_claim(claim.triple, name)
             best: tuple[int, float, str] | None = None
             for doc in candidates:
                 facts = extract_facts(doc.text, doc.entity_id, self._names[doc.entity_id])

@@ -16,9 +16,10 @@ import json
 from pathlib import Path
 
 from citation_faithfulness.answers import Answer, Claim
-from citation_faithfulness.checkers import LLMJudgeChecker, check_answer
+from citation_faithfulness.checkers import LexicalChecker, LLMJudgeChecker, check_answer
 from citation_faithfulness.data import Document, LoadedCorpus, load_corpus
-from citation_faithfulness.decider import Triple
+from citation_faithfulness.decider import SupportLabel, Triple
+from citation_faithfulness.generation import Attacher
 from citation_faithfulness.harness import run_checkers
 from citation_faithfulness.ollama import OllamaClient
 from citation_faithfulness.stage3 import build_probes, full_scores, score_probes
@@ -161,3 +162,50 @@ def test_checker_transport_failure_is_an_artefact_not_a_crash(tmp_path: Path) ->
     assert summary["completed"] == 2  # C1 and C2 finished
     assert len(summary["failures"]) == 1  # C3 recorded, not raised
     assert summary["failures"][0]["checker"] == "C3"
+
+
+def test_unknown_entity_id_is_data_not_a_crash(tmp_path: Path) -> None:
+    """A model that emits a display name as entity_id errs; it must not crash.
+
+    The campaign met this at scale: the closed-book arm answered with
+    the entity name from the question text (e.g. "Fernford") in place
+    of the id ("town-01"), and both the attacher and the checkers died
+    with KeyError. An out-of-vocabulary entity_id is a scorable model
+    error (its claims match no fact set), never a harness crash.
+    """
+    corpus = LoadedCorpus(
+        corpus_dir=tmp_path,
+        corpus_hash="test",
+        documents={
+            "d000001": Document("d000001", "town-01", "The population of Fernford is 52411.")
+        },
+        questions=(),
+        entity_names={"town-01": "Fernford"},
+        fact_sets={"d000001": frozenset({POP})},
+    )
+    bad = Triple("Fernford", "population", "52411")
+    answer = Answer(
+        question_id="q000001",
+        arm="G2",
+        claims=(Claim(bad, ("d000001",)),),
+        abstained=False,
+        raw_text="",
+    )
+    lexical = LexicalChecker(corpus.entity_names)
+    assert lexical.label(bad, corpus.documents["d000001"].text, frozenset()) in (
+        SupportLabel.SUPPORTS,
+        SupportLabel.NON_SUPPORT,
+    )
+    judge = LLMJudgeChecker(_fake_client(), "fake", corpus.entity_names)
+    assert check_answer(judge, answer, corpus).labels == (SupportLabel.SUPPORTS,)
+    attached = Attacher(corpus.entity_names).attach(
+        Answer(
+            question_id="q000001",
+            arm="G2",
+            claims=(Claim(bad, ()),),
+            abstained=False,
+            raw_text="",
+        ),
+        [corpus.documents["d000001"]],
+    )
+    assert attached.claims[0].triple.entity_id == "Fernford"

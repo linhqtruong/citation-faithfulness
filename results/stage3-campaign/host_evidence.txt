@@ -7,3 +7,17 @@ qwen3-vl:8b-instruct 367f8577c5bed4ca5fd016207ce7b069010734f599fd717d8833444373a
 qwen3-coder-ua:latest dc3ab95b801333423c5f8e153c5e946679a0aa8c24892f661268150093188df9
 qwen3-coder:30b 06c1097efce0431c2045fe7b2e5108366e43bee1b4603a7aded8f21689e90bca
 qwen2.5-coder:14b 9ec8897f747e246e970bc5cfdda85d22f1123dc2e3d34978a010a75968716849
+
+TRANSPORT REROUTE (2026-12-26T00:0xZ): the direct M1->RTX leg
+(192.168.68.45) flaps with Errno 65 "No route to host" (passes at
+23:42Z and 23:48Z completed 81/960 items between dropouts; 1,838
+model_failure artefacts recorded, all excluded from scoring). M1->M2
+and M2->RTX legs verified stable (8/8 HTTP 200 from the M2). The
+campaign therefore reaches the SAME RTX Ollama server through an SSH
+tunnel: M1 127.0.0.1:18134 -> coordinator VM -> M2 -> 192.168.68.45:11434.
+The serving model and digest are unchanged (qwen3-vl:8b-instruct,
+367f8577c5bed4ca5fd016207ce7b069010734f599fd717d8833444373a9a318,
+re-verified via /api/ps through the tunnel); every answer record
+carries the digest, so the pin is enforced per item regardless of
+transport path. Manifest host strings after the reroute read
+http://127.0.0.1:18134 for this reason.
