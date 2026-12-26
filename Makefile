@@ -1,7 +1,7 @@
 VENV := .venv
 PY := $(VENV)/bin/python
 
-.PHONY: setup test lint typecheck corpus corpus-verify oracle
+.PHONY: setup test lint typecheck corpus corpus-verify oracle verify figures export export-verify
 
 setup:
 	python3.12 -m venv $(VENV)
@@ -25,3 +25,10 @@ corpus-verify:
 
 oracle:
 	$(PY) -m citation_faithfulness.harness oracle
+
+verify:
+	$(PY) verification/verify_stage3.py
+
+figures: verify
+	$(PY) figures/build_data.py
+	for f in figures/fig*.py; do $(PY) $$f; done
