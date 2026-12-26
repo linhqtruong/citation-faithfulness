@@ -5,18 +5,14 @@ support the claims they are attached to — measured against ground truth
 that is true **by construction**, with no model anywhere in the truth
 pipeline.
 
-**Status:** Stage 3 complete. The generator campaign (320 questions
-x G0/G1/G2, digest-pinned local model) and the checker bake-off are
-run and scored; the full script-computed results are in
-`results/stage3-campaign/RESULTS.md`. Headlines: vanilla RAG reaches
-citation precision 0.735 with almost no contradictions (1 of 788
-pairs); citation-constrained prompting does not help and multiplies
-contradictions (99 pairs) by copying near-miss values; post-hoc
-citation attachment collapses entirely (precision, recall, and
-claim-value accuracy all 0.000 over an invented corpus); the lexical
-checker has no skill beyond the base rate (kappa 0.048, contradiction
-recall 0 by construction) and the LLM judge catches only 27.7% of
-contradictions at 97 tokens per pair. Stage 5 (export) remains.
+**Status:** Complete. The generator campaign (320 questions x
+G0/G1/G2, digest-pinned local model), the checker bake-off, and the
+probes are run and scored; the closing stage added an independent
+verification of every published number (885 cells re-derived, 0
+discrepancies), figures F1-F6, and the paper-data export
+`exports/1.0.0-paper-data/` (46 files, sha256-manifested). No paper
+has been started; that is a separate decision. Plain-language
+findings: `SUMMARY.md`.
 
 ## What this project measures
 
@@ -53,6 +49,49 @@ an NLI model or LLM whose disagreement with humans runs from ~8% to
 ~44% depending on the judgment. This project removes the judge from the
 truth pipeline so the support relation can be measured, and the judges
 themselves scored, on the same items.
+
+## Results
+
+Full script-computed record: `results/stage3-campaign/RESULTS.md`;
+figures: `figures/` (F1-F6, each with its source CSV); independent
+verification: `verification/VERIFICATION.md`; frozen paper-data pack:
+`exports/1.0.0-paper-data/`.
+
+Generator arms (960 answers; Wilson 95% intervals in RESULTS.md):
+
+| Arm | Precision | Recall | F1 | Claim-value accuracy | Contradicting pairs |
+|---|---|---|---|---|---|
+| G0 plain RAG | 0.735 | 0.709 | 0.722 | 0.709 | 1 / 788 |
+| G1 verification-instructed | 0.693 | 0.694 | 0.694 | 0.694 | 99 / 752 |
+| G2 post-hoc attachment | 0.000 | 0.000 | 0.000 | 0.000 | 48 / 95 |
+
+Checkers against the deterministic truth (1,635 pairs):
+
+| Checker | Supports P | Supports R | Contradiction recall | Kappa | Cost |
+|---|---|---|---|---|---|
+| C1 lexical | 0.680 | 1.000 | 0.000 (by construction) | 0.048 | 0 tokens |
+| C2 decider | 1.000 | 1.000 | 1.000 | 1.000 | 0 tokens (truth by construction) |
+| C3 LLM judge | 0.735 | 1.000 | 0.277 | 0.251 | 159,319 tokens (97.4 / pair) |
+
+- **The G1 contradiction trap.** The verification instruction made
+  its arm slightly worse overall and manufactured 99 contradicting
+  pairs to G0's 1, by copying near-miss passages' wrong values into
+  claims that then cite the passages refuting them.
+- **The G2 collapse is a negative result, recorded as one.** Post-hoc
+  citation attachment produced zero supported claims: closed-book
+  generation over an invented corpus guesses values, and the honest
+  attacher matched those guesses to passages asserting different
+  values (48 contradicting, 47 non-supporting of 95 claims).
+- **Abstention (Stratum D, DC6).** Correct abstention 0.850 (G0),
+  0.850 (G1), 0.950 (G2); every failure is a cited failure - uncited
+  failures are 0 in all arms.
+- **Probes.** Swap detection: C2 1.000, C1/C3 0.400 - on a small n
+  (10 planted pairs, 2 answers; only 2 of 360 Stratum A answers had
+  two citations to permute), stated wherever the number appears.
+  Over-citation padding (360 answers, 386 planted pairs) cost
+  0.236-0.355 precision under every checker's own labels.
+- **Cost.** Generation: 276,488 tokens, 513 verified claims, 539.0
+  tokens per verified claim; with the C3 judge, 849.5.
 
 ## System architecture
 
@@ -172,7 +211,11 @@ src/citation_faithfulness/
     metrics.py   support precision/recall, F1, detection rates, Wilson intervals
 tests/           known-answer tests for the metrics module
 corpus/          (Stage 1) frozen corpus versions with manifests
-results/         run artefacts and exported score packs (Stage 2 proofs; Stage 3 campaign + probes; Stage 5 to come)
+results/         run artefacts and score packs (Stage 2 proofs; Stage 3 campaign + probes)
+verification/    the independent verifier and its records (closing stage)
+figures/         F1-F6 (PDF/SVG/PNG) with source CSVs and the inspection record
+exports/         paper-data pack 1.0.0 with sha256 manifest (closing stage)
+SUMMARY.md       the findings in plain language
 ```
 
 ## Roadmap
@@ -184,7 +227,7 @@ results/         run artefacts and exported score packs (Stage 2 proofs; Stage 3
 | 2 | Harness + oracle proof | scripted outputs reproduce hand-computed scores exactly (done: 44/44 cells) |
 | 3 | Generator campaign (G0/G1/G2 × strata A–D) | corpus hash re-verified; cells complete or recorded not_run (done: 960/960, `results/stage3-campaign/`) |
 | 4 | Checker bake-off + swap/padding probes | probe labels verified by the decider before scoring (done with Stage 3; swap probe reached 2/360 A answers — reported with its n) |
-| 5 | Export + paper data pack | figures drawn only from committed score files |
+| 5 | Export + paper data pack | figures drawn only from committed score files (done: `exports/1.0.0-paper-data/`, manifest-verified; closing stage first re-verified every number independently - 885 cells, 0 discrepancies) |
 
 ## Integrity rules (summary; SPEC §10 is normative)
 

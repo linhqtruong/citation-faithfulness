@@ -420,3 +420,25 @@ whose stage has not run does not exist.
   same RTX Ollama, digest-verified per item, via an SSH tunnel
   (host_evidence.txt in the campaign directory). 60 tests green;
   ruff and mypy strict clean. No GitHub push.
+
+- **Closing stage - verification, figures, export (Dec 25, 2026):**
+  an independently written verifier (`verification/verify_stage3.py`,
+  stdlib-only, importing nothing from the study package - enforced by
+  an AST import-ban test plus two tamper tests) re-derived every
+  Stage 3 number from the saved traces and sealed labels and diffed
+  it cell-by-cell against `scores_full.json` (739 cells), the
+  rendered RESULTS.md (140 values), and the probes manifest
+  (6 checks): **885 cells compared, 0 discrepancies**; all six hash
+  chains valid; a digest census confirms every scored answer carries
+  the pinned digest `367f8577...`. Figures F1-F6 per section 11,
+  scripted from the verified pack only (the data builder refuses to
+  run on an unclean verification), each inspected as rendered over
+  three rounds (label collisions in F2-F6 found and fixed; record in
+  `figures/FIGURES.md`); F7 remains the README harness UML. Paper-data
+  export `exports/1.0.0-paper-data/` (46 files under MANIFEST.sha256;
+  re-hash verified in Python and with the system shasum) whose
+  provenance README states the transport history (1,932 excluded
+  failure artefacts, 0 items lost, SSH-tunnel reroute) and the swap
+  probe's small n plainly. README gained a Results section;
+  SUMMARY.md written in plain language. 64 tests green; ruff and
+  mypy strict clean. No GitHub push; no paper started (Linh's call).
