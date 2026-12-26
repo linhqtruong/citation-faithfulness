@@ -29,11 +29,12 @@ from typing import Any, cast
 
 from citation_faithfulness.answers import Answer
 from citation_faithfulness.data import LoadedCorpus, load_corpus
-from citation_faithfulness.decider import SupportLabel
+from citation_faithfulness.decider import SupportLabel, Triple
 from citation_faithfulness.harness import run_checkers
 from citation_faithfulness.ollama import OllamaClient
 from citation_faithfulness.probes import pad_citations, swap_citations
 from citation_faithfulness.scoring import (
+    _proportion,
     aggregate,
     checker_block,
     over_citation_cost,
@@ -299,6 +300,23 @@ def full_scores(
             "tokens_per_verified_pair": (entry["tokens"] / tp if tp else None),
         }
     verified_claims = sum(1 for s in scores for v in s.claim_verdicts if v.supported)
+    truth_table = json.loads(
+        (corpus.corpus_dir / "truth_table.json").read_text(encoding="utf-8")
+    )
+    true_triples = {
+        Triple(entity_id=entity_id, attribute=attribute, value=value)
+        for entity_id, record in truth_table["entities"].items()
+        for attribute, value in record["attributes"].items()
+    }
+    claim_truth: dict[str, Any] = {}
+    for arm in sorted({a.arm for a in answers}):
+        arm_claims = [c for a in answers if a.arm == arm for c in a.claims]
+        correct = sum(1 for c in arm_claims if c.triple in true_triples)
+        claim_truth[arm] = {
+            "claims": len(arm_claims),
+            "true_value_claims": correct,
+            "claim_value_accuracy": _proportion(correct, len(arm_claims)),
+        }
     gen_tokens = sum(a.prompt_tokens + a.completion_tokens for a in answers)
     c3_tokens = int(checker_cost.get("C3", {}).get("tokens", 0))
     pack: dict[str, Any] = {
@@ -318,6 +336,7 @@ def full_scores(
         "by_stratum": by_stratum,
         "by_arm_stratum": by_arm_stratum,
         "checkers": checker_blocks,
+        "claim_truth": claim_truth,
         "cost": {
             "generation_tokens": gen_tokens,
             "generation_latency_s": sum(a.latency_s for a in answers),
@@ -375,15 +394,18 @@ def render_results_md(pack: dict[str, Any], header: dict[str, Any]) -> str:
         "",
         "## Generator arms (RQ1, RQ2)",
         "",
-        "| Arm | Precision | Recall | F1 | Citation accuracy | Pairs (S/C/NS) | Claims |",
-        "|---|---|---|---|---|---|---|",
+        "| Arm | Precision | Recall | F1 | Citation accuracy | "
+        "Claim-value accuracy | Pairs (S/C/NS) | Claims |",
+        "|---|---|---|---|---|---|---|---|",
     ]
     for arm, block in pack["by_arm"].items():
         counts = block["pair_label_counts"]
+        truth = pack.get("claim_truth", {}).get(arm, {})
         lines.append(
             f"| {arm} | {_fmt(block['citation_precision'])} | "
             f"{_fmt(block['claim_support_recall'])} | {_fmt_num(block['support_f1'], 3)} | "
-            f"{_fmt(block['citation_accuracy'])} | {counts['supports']}/"
+            f"{_fmt(block['citation_accuracy'])} | "
+            f"{_fmt(truth.get('claim_value_accuracy'))} | {counts['supports']}/"
             f"{counts['contradicts']}/{counts['non_support']} | {block['claims']} |"
         )
     lines += [
