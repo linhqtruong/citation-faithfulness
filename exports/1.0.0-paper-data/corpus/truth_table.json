@@ -1,0 +1,430 @@
+{
+  "entities": {
+    "company-01": {
+      "attributes": {
+        "ceo": "Noor Granto",
+        "employees": "9985",
+        "flagship_product": "Kelvin Chair",
+        "founded_year": "1940",
+        "headquarters": "Inverstead"
+      },
+      "kind": "company",
+      "name": "Luminor Holdings"
+    },
+    "company-02": {
+      "attributes": {
+        "ceo": "Noor Haddad",
+        "employees": "36622",
+        "flagship_product": "Lumen Desk",
+        "founded_year": "2002",
+        "headquarters": "Bramleigh"
+      },
+      "kind": "company",
+      "name": "Corvane Holdings"
+    },
+    "company-03": {
+      "attributes": {
+        "ceo": "Hugo Lindqvist",
+        "employees": "47310",
+        "flagship_product": "Nimbus Shelf",
+        "founded_year": "1959",
+        "headquarters": "Bramleigh"
+      },
+      "kind": "company",
+      "name": "Corvale Holdings"
+    },
+    "company-04": {
+      "attributes": {
+        "ceo": "Ulf Vane",
+        "employees": "16980",
+        "flagship_product": "Nimbus Heater",
+        "founded_year": "2012",
+        "headquarters": "Fernfield"
+      },
+      "kind": "company",
+      "name": "Norvanta Systems"
+    },
+    "company-05": {
+      "attributes": {
+        "ceo": "Lena Lindqvist",
+        "employees": "19810",
+        "flagship_product": "Velora Mug",
+        "founded_year": "2011",
+        "headquarters": "Kelverton"
+      },
+      "kind": "company",
+      "name": "Helixora Labs"
+    },
+    "company-06": {
+      "attributes": {
+        "ceo": "Sara Granto",
+        "employees": "6146",
+        "flagship_product": "Tempo Heater",
+        "founded_year": "1946",
+        "headquarters": "Alderby"
+      },
+      "kind": "company",
+      "name": "Quantia Group"
+    },
+    "company-07": {
+      "attributes": {
+        "ceo": "Aiko Arnaud",
+        "employees": "15448",
+        "flagship_product": "Alder Chair",
+        "founded_year": "1990",
+        "headquarters": "Fernfield"
+      },
+      "kind": "company",
+      "name": "Bellmere Foods"
+    },
+    "company-08": {
+      "attributes": {
+        "ceo": "Ines Nandakumar",
+        "employees": "21537",
+        "flagship_product": "Alder Desk",
+        "founded_year": "1973",
+        "headquarters": "Millbridge"
+      },
+      "kind": "company",
+      "name": "Ostara Energy"
+    },
+    "company-09": {
+      "attributes": {
+        "ceo": "Ulf Solberg",
+        "employees": "40845",
+        "flagship_product": "Lumen Heater",
+        "founded_year": "1991",
+        "headquarters": "Millbridge"
+      },
+      "kind": "company",
+      "name": "Trivane Logistics"
+    },
+    "person-01": {
+      "attributes": {
+        "birth_year": "1975",
+        "employer": "Trivane Logistics",
+        "field": "hydrology",
+        "hometown": "Millbrook",
+        "occupation": "pilot"
+      },
+      "kind": "person",
+      "name": "Ulf Korholm"
+    },
+    "person-02": {
+      "attributes": {
+        "birth_year": "1958",
+        "employer": "Ostara Energy",
+        "field": "robotics",
+        "hometown": "Kelverton",
+        "occupation": "teacher"
+      },
+      "kind": "person",
+      "name": "Rhea Wexford"
+    },
+    "person-03": {
+      "attributes": {
+        "birth_year": "1982",
+        "employer": "Trivane Logistics",
+        "field": "hydrology",
+        "hometown": "Alderbury",
+        "occupation": "farmer"
+      },
+      "kind": "person",
+      "name": "Aiko Granto"
+    },
+    "person-04": {
+      "attributes": {
+        "birth_year": "1979",
+        "employer": "Bellmere Foods",
+        "field": "hydrology",
+        "hometown": "Millbridge",
+        "occupation": "engineer"
+      },
+      "kind": "person",
+      "name": "Maren Solberg"
+    },
+    "person-05": {
+      "attributes": {
+        "birth_year": "1966",
+        "employer": "Corvane Holdings",
+        "field": "acoustics",
+        "hometown": "Alderbury",
+        "occupation": "teacher"
+      },
+      "kind": "person",
+      "name": "Tomas Lindqvist"
+    },
+    "person-06": {
+      "attributes": {
+        "birth_year": "2000",
+        "employer": "Ostara Energy",
+        "field": "oncology",
+        "hometown": "Millbridge",
+        "occupation": "librarian"
+      },
+      "kind": "person",
+      "name": "Sara Lindqvist"
+    },
+    "person-07": {
+      "attributes": {
+        "birth_year": "1971",
+        "employer": "Bellmere Foods",
+        "field": "linguistics",
+        "hometown": "Fernford",
+        "occupation": "farmer"
+      },
+      "kind": "person",
+      "name": "Priya Nandakumar"
+    },
+    "person-08": {
+      "attributes": {
+        "birth_year": "1965",
+        "employer": "Corvale Holdings",
+        "field": "hydrology",
+        "hometown": "Alderby",
+        "occupation": "librarian"
+      },
+      "kind": "person",
+      "name": "Elias Vane"
+    },
+    "person-09": {
+      "attributes": {
+        "birth_year": "1983",
+        "employer": "Helixora Labs",
+        "field": "oncology",
+        "hometown": "Alderby",
+        "occupation": "librarian"
+      },
+      "kind": "person",
+      "name": "Noor Haddad"
+    },
+    "product-01": {
+      "attributes": {
+        "category": "outdoor",
+        "manufacturer": "Quantia Group",
+        "price_usd": "1732",
+        "release_year": "2018",
+        "weight_g": "6332"
+      },
+      "kind": "product",
+      "name": "Pulse Heater"
+    },
+    "product-02": {
+      "attributes": {
+        "category": "outdoor",
+        "manufacturer": "Bellmere Foods",
+        "price_usd": "897",
+        "release_year": "2024",
+        "weight_g": "9324"
+      },
+      "kind": "product",
+      "name": "Pulse Healer"
+    },
+    "product-03": {
+      "attributes": {
+        "category": "kitchen",
+        "manufacturer": "Ostara Energy",
+        "price_usd": "2189",
+        "release_year": "2020",
+        "weight_g": "11041"
+      },
+      "kind": "product",
+      "name": "Juniper Chair"
+    },
+    "product-04": {
+      "attributes": {
+        "category": "furniture",
+        "manufacturer": "Corvale Holdings",
+        "price_usd": "1552",
+        "release_year": "2017",
+        "weight_g": "5766"
+      },
+      "kind": "product",
+      "name": "Juniper Table"
+    },
+    "product-05": {
+      "attributes": {
+        "category": "heating",
+        "manufacturer": "Norvanta Systems",
+        "price_usd": "367",
+        "release_year": "2016",
+        "weight_g": "637"
+      },
+      "kind": "product",
+      "name": "Nimbus Kettle"
+    },
+    "product-06": {
+      "attributes": {
+        "category": "heating",
+        "manufacturer": "Quantia Group",
+        "price_usd": "1831",
+        "release_year": "2015",
+        "weight_g": "8986"
+      },
+      "kind": "product",
+      "name": "Aero Mug"
+    },
+    "product-07": {
+      "attributes": {
+        "category": "audio",
+        "manufacturer": "Luminor Holdings",
+        "price_usd": "535",
+        "release_year": "2018",
+        "weight_g": "3528"
+      },
+      "kind": "product",
+      "name": "Tempo Clock"
+    },
+    "product-08": {
+      "attributes": {
+        "category": "heating",
+        "manufacturer": "Corvane Holdings",
+        "price_usd": "498",
+        "release_year": "2024",
+        "weight_g": "8809"
+      },
+      "kind": "product",
+      "name": "Lumen Desk"
+    },
+    "product-09": {
+      "attributes": {
+        "category": "furniture",
+        "manufacturer": "Ostara Energy",
+        "price_usd": "956",
+        "release_year": "2026",
+        "weight_g": "9870"
+      },
+      "kind": "product",
+      "name": "Orbit Fan"
+    },
+    "town-01": {
+      "attributes": {
+        "county": "Ost County",
+        "elevation_m": "707",
+        "founded_year": "1685",
+        "mayor": "Noor Granto",
+        "population": "52411"
+      },
+      "kind": "town",
+      "name": "Fernford"
+    },
+    "town-02": {
+      "attributes": {
+        "county": "Ost County",
+        "elevation_m": "18",
+        "founded_year": "1680",
+        "mayor": "Omar Beltran",
+        "population": "84497"
+      },
+      "kind": "town",
+      "name": "Fernfield"
+    },
+    "town-03": {
+      "attributes": {
+        "county": "Bram County",
+        "elevation_m": "819",
+        "founded_year": "1870",
+        "mayor": "Hugo Wexford",
+        "population": "56026"
+      },
+      "kind": "town",
+      "name": "Alderby"
+    },
+    "town-04": {
+      "attributes": {
+        "county": "Mill County",
+        "elevation_m": "1808",
+        "founded_year": "1743",
+        "mayor": "Noor Vane",
+        "population": "80530"
+      },
+      "kind": "town",
+      "name": "Alderbury"
+    },
+    "town-05": {
+      "attributes": {
+        "county": "Kelver County",
+        "elevation_m": "1867",
+        "founded_year": "1872",
+        "mayor": "Ulf Beltran",
+        "population": "26145"
+      },
+      "kind": "town",
+      "name": "Inverstead"
+    },
+    "town-06": {
+      "attributes": {
+        "county": "Dun County",
+        "elevation_m": "2243",
+        "founded_year": "1935",
+        "mayor": "Felix Rennert",
+        "population": "32577"
+      },
+      "kind": "town",
+      "name": "Millbrook"
+    },
+    "town-07": {
+      "attributes": {
+        "county": "Dun County",
+        "elevation_m": "301",
+        "founded_year": "1791",
+        "mayor": "Sara Korholm",
+        "population": "68277"
+      },
+      "kind": "town",
+      "name": "Millbridge"
+    },
+    "town-08": {
+      "attributes": {
+        "county": "Fern County",
+        "elevation_m": "1418",
+        "founded_year": "1809",
+        "mayor": "Felix Solberg",
+        "population": "7810"
+      },
+      "kind": "town",
+      "name": "Kelverton"
+    },
+    "town-09": {
+      "attributes": {
+        "county": "Dun County",
+        "elevation_m": "1234",
+        "founded_year": "1792",
+        "mayor": "Tomas Nandakumar",
+        "population": "94135"
+      },
+      "kind": "town",
+      "name": "Bramleigh"
+    }
+  },
+  "near_name_pairs": [
+    [
+      "town-01",
+      "town-02"
+    ],
+    [
+      "town-03",
+      "town-04"
+    ],
+    [
+      "town-06",
+      "town-07"
+    ],
+    [
+      "company-02",
+      "company-03"
+    ],
+    [
+      "product-01",
+      "product-02"
+    ],
+    [
+      "product-03",
+      "product-04"
+    ],
+    [
+      "person-05",
+      "person-06"
+    ]
+  ]
+}

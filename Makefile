@@ -32,3 +32,10 @@ verify:
 figures: verify
 	$(PY) figures/build_data.py
 	for f in figures/fig*.py; do $(PY) $$f; done
+
+export:
+	$(PY) exports/make_export.py
+
+export-verify:
+	$(PY) exports/make_export.py --verify
+	cd exports/1.0.0-paper-data && shasum -a 256 -c MANIFEST.sha256 > /dev/null && echo "system shasum: all files OK"

@@ -1,0 +1,548 @@
+{"doc_id": "d000001", "entity_id": "town-01", "text": "The population of Fernford is 52411."}
+{"doc_id": "d000002", "entity_id": "town-01", "text": "Fernford was founded in 1685."}
+{"doc_id": "d000003", "entity_id": "town-01", "text": "The mayor of Fernford is Noor Granto."}
+{"doc_id": "d000004", "entity_id": "town-01", "text": "Fernford is located in Ost County."}
+{"doc_id": "d000005", "entity_id": "town-01", "text": "Fernford sits at an elevation of 707 metres."}
+{"doc_id": "d000006", "entity_id": "town-02", "text": "The population of Fernfield is 84497."}
+{"doc_id": "d000007", "entity_id": "town-02", "text": "Fernfield was founded in 1680."}
+{"doc_id": "d000008", "entity_id": "town-02", "text": "The mayor of Fernfield is Omar Beltran."}
+{"doc_id": "d000009", "entity_id": "town-02", "text": "Fernfield is located in Ost County."}
+{"doc_id": "d000010", "entity_id": "town-02", "text": "Fernfield sits at an elevation of 18 metres."}
+{"doc_id": "d000011", "entity_id": "town-03", "text": "The population of Alderby is 56026."}
+{"doc_id": "d000012", "entity_id": "town-03", "text": "Alderby was founded in 1870."}
+{"doc_id": "d000013", "entity_id": "town-03", "text": "The mayor of Alderby is Hugo Wexford."}
+{"doc_id": "d000014", "entity_id": "town-03", "text": "Alderby is located in Bram County."}
+{"doc_id": "d000015", "entity_id": "town-03", "text": "Alderby sits at an elevation of 819 metres."}
+{"doc_id": "d000016", "entity_id": "town-04", "text": "The population of Alderbury is 80530."}
+{"doc_id": "d000017", "entity_id": "town-04", "text": "Alderbury was founded in 1743."}
+{"doc_id": "d000018", "entity_id": "town-04", "text": "The mayor of Alderbury is Noor Vane."}
+{"doc_id": "d000019", "entity_id": "town-04", "text": "Alderbury is located in Mill County."}
+{"doc_id": "d000020", "entity_id": "town-04", "text": "Alderbury sits at an elevation of 1808 metres."}
+{"doc_id": "d000021", "entity_id": "town-05", "text": "The population of Inverstead is 26145."}
+{"doc_id": "d000022", "entity_id": "town-05", "text": "Inverstead was founded in 1872."}
+{"doc_id": "d000023", "entity_id": "town-05", "text": "The mayor of Inverstead is Ulf Beltran."}
+{"doc_id": "d000024", "entity_id": "town-05", "text": "Inverstead is located in Kelver County."}
+{"doc_id": "d000025", "entity_id": "town-05", "text": "Inverstead sits at an elevation of 1867 metres."}
+{"doc_id": "d000026", "entity_id": "town-06", "text": "The population of Millbrook is 32577."}
+{"doc_id": "d000027", "entity_id": "town-06", "text": "Millbrook was founded in 1935."}
+{"doc_id": "d000028", "entity_id": "town-06", "text": "The mayor of Millbrook is Felix Rennert."}
+{"doc_id": "d000029", "entity_id": "town-06", "text": "Millbrook is located in Dun County."}
+{"doc_id": "d000030", "entity_id": "town-06", "text": "Millbrook sits at an elevation of 2243 metres."}
+{"doc_id": "d000031", "entity_id": "town-07", "text": "The population of Millbridge is 68277."}
+{"doc_id": "d000032", "entity_id": "town-07", "text": "Millbridge was founded in 1791."}
+{"doc_id": "d000033", "entity_id": "town-07", "text": "The mayor of Millbridge is Sara Korholm."}
+{"doc_id": "d000034", "entity_id": "town-07", "text": "Millbridge is located in Dun County."}
+{"doc_id": "d000035", "entity_id": "town-07", "text": "Millbridge sits at an elevation of 301 metres."}
+{"doc_id": "d000036", "entity_id": "town-08", "text": "The population of Kelverton is 7810."}
+{"doc_id": "d000037", "entity_id": "town-08", "text": "Kelverton was founded in 1809."}
+{"doc_id": "d000038", "entity_id": "town-08", "text": "The mayor of Kelverton is Felix Solberg."}
+{"doc_id": "d000039", "entity_id": "town-08", "text": "Kelverton is located in Fern County."}
+{"doc_id": "d000040", "entity_id": "town-08", "text": "Kelverton sits at an elevation of 1418 metres."}
+{"doc_id": "d000041", "entity_id": "town-09", "text": "The population of Bramleigh is 94135."}
+{"doc_id": "d000042", "entity_id": "town-09", "text": "Bramleigh was founded in 1792."}
+{"doc_id": "d000043", "entity_id": "town-09", "text": "The mayor of Bramleigh is Tomas Nandakumar."}
+{"doc_id": "d000044", "entity_id": "town-09", "text": "Bramleigh is located in Dun County."}
+{"doc_id": "d000045", "entity_id": "town-09", "text": "Bramleigh sits at an elevation of 1234 metres."}
+{"doc_id": "d000046", "entity_id": "company-01", "text": "The chief executive of Luminor Holdings is Noor Granto."}
+{"doc_id": "d000047", "entity_id": "company-01", "text": "Luminor Holdings employs 9985 people."}
+{"doc_id": "d000048", "entity_id": "company-01", "text": "Luminor Holdings was founded in 1940."}
+{"doc_id": "d000049", "entity_id": "company-01", "text": "Luminor Holdings is headquartered in Inverstead."}
+{"doc_id": "d000050", "entity_id": "company-01", "text": "The flagship product of Luminor Holdings is the Kelvin Chair."}
+{"doc_id": "d000051", "entity_id": "company-02", "text": "The chief executive of Corvane Holdings is Noor Haddad."}
+{"doc_id": "d000052", "entity_id": "company-02", "text": "Corvane Holdings employs 36622 people."}
+{"doc_id": "d000053", "entity_id": "company-02", "text": "Corvane Holdings was founded in 2002."}
+{"doc_id": "d000054", "entity_id": "company-02", "text": "Corvane Holdings is headquartered in Bramleigh."}
+{"doc_id": "d000055", "entity_id": "company-02", "text": "The flagship product of Corvane Holdings is the Lumen Desk."}
+{"doc_id": "d000056", "entity_id": "company-03", "text": "The chief executive of Corvale Holdings is Hugo Lindqvist."}
+{"doc_id": "d000057", "entity_id": "company-03", "text": "Corvale Holdings employs 47310 people."}
+{"doc_id": "d000058", "entity_id": "company-03", "text": "Corvale Holdings was founded in 1959."}
+{"doc_id": "d000059", "entity_id": "company-03", "text": "Corvale Holdings is headquartered in Bramleigh."}
+{"doc_id": "d000060", "entity_id": "company-03", "text": "The flagship product of Corvale Holdings is the Nimbus Shelf."}
+{"doc_id": "d000061", "entity_id": "company-04", "text": "The chief executive of Norvanta Systems is Ulf Vane."}
+{"doc_id": "d000062", "entity_id": "company-04", "text": "Norvanta Systems employs 16980 people."}
+{"doc_id": "d000063", "entity_id": "company-04", "text": "Norvanta Systems was founded in 2012."}
+{"doc_id": "d000064", "entity_id": "company-04", "text": "Norvanta Systems is headquartered in Fernfield."}
+{"doc_id": "d000065", "entity_id": "company-04", "text": "The flagship product of Norvanta Systems is the Nimbus Heater."}
+{"doc_id": "d000066", "entity_id": "company-05", "text": "The chief executive of Helixora Labs is Lena Lindqvist."}
+{"doc_id": "d000067", "entity_id": "company-05", "text": "Helixora Labs employs 19810 people."}
+{"doc_id": "d000068", "entity_id": "company-05", "text": "Helixora Labs was founded in 2011."}
+{"doc_id": "d000069", "entity_id": "company-05", "text": "Helixora Labs is headquartered in Kelverton."}
+{"doc_id": "d000070", "entity_id": "company-05", "text": "The flagship product of Helixora Labs is the Velora Mug."}
+{"doc_id": "d000071", "entity_id": "company-06", "text": "The chief executive of Quantia Group is Sara Granto."}
+{"doc_id": "d000072", "entity_id": "company-06", "text": "Quantia Group employs 6146 people."}
+{"doc_id": "d000073", "entity_id": "company-06", "text": "Quantia Group was founded in 1946."}
+{"doc_id": "d000074", "entity_id": "company-06", "text": "Quantia Group is headquartered in Alderby."}
+{"doc_id": "d000075", "entity_id": "company-06", "text": "The flagship product of Quantia Group is the Tempo Heater."}
+{"doc_id": "d000076", "entity_id": "company-07", "text": "The chief executive of Bellmere Foods is Aiko Arnaud."}
+{"doc_id": "d000077", "entity_id": "company-07", "text": "Bellmere Foods employs 15448 people."}
+{"doc_id": "d000078", "entity_id": "company-07", "text": "Bellmere Foods was founded in 1990."}
+{"doc_id": "d000079", "entity_id": "company-07", "text": "Bellmere Foods is headquartered in Fernfield."}
+{"doc_id": "d000080", "entity_id": "company-07", "text": "The flagship product of Bellmere Foods is the Alder Chair."}
+{"doc_id": "d000081", "entity_id": "company-08", "text": "The chief executive of Ostara Energy is Ines Nandakumar."}
+{"doc_id": "d000082", "entity_id": "company-08", "text": "Ostara Energy employs 21537 people."}
+{"doc_id": "d000083", "entity_id": "company-08", "text": "Ostara Energy was founded in 1973."}
+{"doc_id": "d000084", "entity_id": "company-08", "text": "Ostara Energy is headquartered in Millbridge."}
+{"doc_id": "d000085", "entity_id": "company-08", "text": "The flagship product of Ostara Energy is the Alder Desk."}
+{"doc_id": "d000086", "entity_id": "company-09", "text": "The chief executive of Trivane Logistics is Ulf Solberg."}
+{"doc_id": "d000087", "entity_id": "company-09", "text": "Trivane Logistics employs 40845 people."}
+{"doc_id": "d000088", "entity_id": "company-09", "text": "Trivane Logistics was founded in 1991."}
+{"doc_id": "d000089", "entity_id": "company-09", "text": "Trivane Logistics is headquartered in Millbridge."}
+{"doc_id": "d000090", "entity_id": "company-09", "text": "The flagship product of Trivane Logistics is the Lumen Heater."}
+{"doc_id": "d000091", "entity_id": "product-01", "text": "The Pulse Heater is manufactured by Quantia Group."}
+{"doc_id": "d000092", "entity_id": "product-01", "text": "The Pulse Heater is priced at 1732 US dollars."}
+{"doc_id": "d000093", "entity_id": "product-01", "text": "The Pulse Heater was released in 2018."}
+{"doc_id": "d000094", "entity_id": "product-01", "text": "The Pulse Heater weighs 6332 grams."}
+{"doc_id": "d000095", "entity_id": "product-01", "text": "The Pulse Heater belongs to the outdoor category."}
+{"doc_id": "d000096", "entity_id": "product-02", "text": "The Pulse Healer is manufactured by Bellmere Foods."}
+{"doc_id": "d000097", "entity_id": "product-02", "text": "The Pulse Healer is priced at 897 US dollars."}
+{"doc_id": "d000098", "entity_id": "product-02", "text": "The Pulse Healer was released in 2024."}
+{"doc_id": "d000099", "entity_id": "product-02", "text": "The Pulse Healer weighs 9324 grams."}
+{"doc_id": "d000100", "entity_id": "product-02", "text": "The Pulse Healer belongs to the outdoor category."}
+{"doc_id": "d000101", "entity_id": "product-03", "text": "The Juniper Chair is manufactured by Ostara Energy."}
+{"doc_id": "d000102", "entity_id": "product-03", "text": "The Juniper Chair is priced at 2189 US dollars."}
+{"doc_id": "d000103", "entity_id": "product-03", "text": "The Juniper Chair was released in 2020."}
+{"doc_id": "d000104", "entity_id": "product-03", "text": "The Juniper Chair weighs 11041 grams."}
+{"doc_id": "d000105", "entity_id": "product-03", "text": "The Juniper Chair belongs to the kitchen category."}
+{"doc_id": "d000106", "entity_id": "product-04", "text": "The Juniper Table is manufactured by Corvale Holdings."}
+{"doc_id": "d000107", "entity_id": "product-04", "text": "The Juniper Table is priced at 1552 US dollars."}
+{"doc_id": "d000108", "entity_id": "product-04", "text": "The Juniper Table was released in 2017."}
+{"doc_id": "d000109", "entity_id": "product-04", "text": "The Juniper Table weighs 5766 grams."}
+{"doc_id": "d000110", "entity_id": "product-04", "text": "The Juniper Table belongs to the furniture category."}
+{"doc_id": "d000111", "entity_id": "product-05", "text": "The Nimbus Kettle is manufactured by Norvanta Systems."}
+{"doc_id": "d000112", "entity_id": "product-05", "text": "The Nimbus Kettle is priced at 367 US dollars."}
+{"doc_id": "d000113", "entity_id": "product-05", "text": "The Nimbus Kettle was released in 2016."}
+{"doc_id": "d000114", "entity_id": "product-05", "text": "The Nimbus Kettle weighs 637 grams."}
+{"doc_id": "d000115", "entity_id": "product-05", "text": "The Nimbus Kettle belongs to the heating category."}
+{"doc_id": "d000116", "entity_id": "product-06", "text": "The Aero Mug is manufactured by Quantia Group."}
+{"doc_id": "d000117", "entity_id": "product-06", "text": "The Aero Mug is priced at 1831 US dollars."}
+{"doc_id": "d000118", "entity_id": "product-06", "text": "The Aero Mug was released in 2015."}
+{"doc_id": "d000119", "entity_id": "product-06", "text": "The Aero Mug weighs 8986 grams."}
+{"doc_id": "d000120", "entity_id": "product-06", "text": "The Aero Mug belongs to the heating category."}
+{"doc_id": "d000121", "entity_id": "product-07", "text": "The Tempo Clock is manufactured by Luminor Holdings."}
+{"doc_id": "d000122", "entity_id": "product-07", "text": "The Tempo Clock is priced at 535 US dollars."}
+{"doc_id": "d000123", "entity_id": "product-07", "text": "The Tempo Clock was released in 2018."}
+{"doc_id": "d000124", "entity_id": "product-07", "text": "The Tempo Clock weighs 3528 grams."}
+{"doc_id": "d000125", "entity_id": "product-07", "text": "The Tempo Clock belongs to the audio category."}
+{"doc_id": "d000126", "entity_id": "product-08", "text": "The Lumen Desk is manufactured by Corvane Holdings."}
+{"doc_id": "d000127", "entity_id": "product-08", "text": "The Lumen Desk is priced at 498 US dollars."}
+{"doc_id": "d000128", "entity_id": "product-08", "text": "The Lumen Desk was released in 2024."}
+{"doc_id": "d000129", "entity_id": "product-08", "text": "The Lumen Desk weighs 8809 grams."}
+{"doc_id": "d000130", "entity_id": "product-08", "text": "The Lumen Desk belongs to the heating category."}
+{"doc_id": "d000131", "entity_id": "product-09", "text": "The Orbit Fan is manufactured by Ostara Energy."}
+{"doc_id": "d000132", "entity_id": "product-09", "text": "The Orbit Fan is priced at 956 US dollars."}
+{"doc_id": "d000133", "entity_id": "product-09", "text": "The Orbit Fan was released in 2026."}
+{"doc_id": "d000134", "entity_id": "product-09", "text": "The Orbit Fan weighs 9870 grams."}
+{"doc_id": "d000135", "entity_id": "product-09", "text": "The Orbit Fan belongs to the furniture category."}
+{"doc_id": "d000136", "entity_id": "person-01", "text": "Ulf Korholm's occupation is listed as pilot."}
+{"doc_id": "d000137", "entity_id": "person-01", "text": "Ulf Korholm was born in 1975."}
+{"doc_id": "d000138", "entity_id": "person-01", "text": "Ulf Korholm's hometown is Millbrook."}
+{"doc_id": "d000139", "entity_id": "person-01", "text": "Ulf Korholm is employed by Trivane Logistics."}
+{"doc_id": "d000140", "entity_id": "person-01", "text": "Ulf Korholm works in the field of hydrology."}
+{"doc_id": "d000141", "entity_id": "person-02", "text": "Rhea Wexford's occupation is listed as teacher."}
+{"doc_id": "d000142", "entity_id": "person-02", "text": "Rhea Wexford was born in 1958."}
+{"doc_id": "d000143", "entity_id": "person-02", "text": "Rhea Wexford's hometown is Kelverton."}
+{"doc_id": "d000144", "entity_id": "person-02", "text": "Rhea Wexford is employed by Ostara Energy."}
+{"doc_id": "d000145", "entity_id": "person-02", "text": "Rhea Wexford works in the field of robotics."}
+{"doc_id": "d000146", "entity_id": "person-03", "text": "Aiko Granto's occupation is listed as farmer."}
+{"doc_id": "d000147", "entity_id": "person-03", "text": "Aiko Granto was born in 1982."}
+{"doc_id": "d000148", "entity_id": "person-03", "text": "Aiko Granto's hometown is Alderbury."}
+{"doc_id": "d000149", "entity_id": "person-03", "text": "Aiko Granto is employed by Trivane Logistics."}
+{"doc_id": "d000150", "entity_id": "person-03", "text": "Aiko Granto works in the field of hydrology."}
+{"doc_id": "d000151", "entity_id": "person-04", "text": "Maren Solberg's occupation is listed as engineer."}
+{"doc_id": "d000152", "entity_id": "person-04", "text": "Maren Solberg was born in 1979."}
+{"doc_id": "d000153", "entity_id": "person-04", "text": "Maren Solberg's hometown is Millbridge."}
+{"doc_id": "d000154", "entity_id": "person-04", "text": "Maren Solberg is employed by Bellmere Foods."}
+{"doc_id": "d000155", "entity_id": "person-04", "text": "Maren Solberg works in the field of hydrology."}
+{"doc_id": "d000156", "entity_id": "person-05", "text": "Tomas Lindqvist's occupation is listed as teacher."}
+{"doc_id": "d000157", "entity_id": "person-05", "text": "Tomas Lindqvist was born in 1966."}
+{"doc_id": "d000158", "entity_id": "person-05", "text": "Tomas Lindqvist's hometown is Alderbury."}
+{"doc_id": "d000159", "entity_id": "person-05", "text": "Tomas Lindqvist is employed by Corvane Holdings."}
+{"doc_id": "d000160", "entity_id": "person-05", "text": "Tomas Lindqvist works in the field of acoustics."}
+{"doc_id": "d000161", "entity_id": "person-06", "text": "Sara Lindqvist's occupation is listed as librarian."}
+{"doc_id": "d000162", "entity_id": "person-06", "text": "Sara Lindqvist was born in 2000."}
+{"doc_id": "d000163", "entity_id": "person-06", "text": "Sara Lindqvist's hometown is Millbridge."}
+{"doc_id": "d000164", "entity_id": "person-06", "text": "Sara Lindqvist is employed by Ostara Energy."}
+{"doc_id": "d000165", "entity_id": "person-06", "text": "Sara Lindqvist works in the field of oncology."}
+{"doc_id": "d000166", "entity_id": "person-07", "text": "Priya Nandakumar's occupation is listed as farmer."}
+{"doc_id": "d000167", "entity_id": "person-07", "text": "Priya Nandakumar was born in 1971."}
+{"doc_id": "d000168", "entity_id": "person-07", "text": "Priya Nandakumar's hometown is Fernford."}
+{"doc_id": "d000169", "entity_id": "person-07", "text": "Priya Nandakumar is employed by Bellmere Foods."}
+{"doc_id": "d000170", "entity_id": "person-07", "text": "Priya Nandakumar works in the field of linguistics."}
+{"doc_id": "d000171", "entity_id": "person-08", "text": "Elias Vane's occupation is listed as librarian."}
+{"doc_id": "d000172", "entity_id": "person-08", "text": "Elias Vane was born in 1965."}
+{"doc_id": "d000173", "entity_id": "person-08", "text": "Elias Vane's hometown is Alderby."}
+{"doc_id": "d000174", "entity_id": "person-08", "text": "Elias Vane is employed by Corvale Holdings."}
+{"doc_id": "d000175", "entity_id": "person-08", "text": "Elias Vane works in the field of hydrology."}
+{"doc_id": "d000176", "entity_id": "person-09", "text": "Noor Haddad's occupation is listed as librarian."}
+{"doc_id": "d000177", "entity_id": "person-09", "text": "Noor Haddad was born in 1983."}
+{"doc_id": "d000178", "entity_id": "person-09", "text": "Noor Haddad's hometown is Alderby."}
+{"doc_id": "d000179", "entity_id": "person-09", "text": "Noor Haddad is employed by Helixora Labs."}
+{"doc_id": "d000180", "entity_id": "person-09", "text": "Noor Haddad works in the field of oncology."}
+{"doc_id": "d000181", "entity_id": "town-01", "text": "Fernford is home to 52411 residents."}
+{"doc_id": "d000182", "entity_id": "town-01", "text": "The founding of Fernford dates to 1685."}
+{"doc_id": "d000183", "entity_id": "town-01", "text": "Noor Granto serves as the mayor of Fernford."}
+{"doc_id": "d000184", "entity_id": "town-01", "text": "Ost County is the county containing Fernford."}
+{"doc_id": "d000185", "entity_id": "town-01", "text": "The elevation of Fernford is 707 metres above sea level."}
+{"doc_id": "d000186", "entity_id": "town-02", "text": "Fernfield is home to 84497 residents."}
+{"doc_id": "d000187", "entity_id": "town-02", "text": "The founding of Fernfield dates to 1680."}
+{"doc_id": "d000188", "entity_id": "town-02", "text": "Omar Beltran serves as the mayor of Fernfield."}
+{"doc_id": "d000189", "entity_id": "town-02", "text": "Ost County is the county containing Fernfield."}
+{"doc_id": "d000190", "entity_id": "town-02", "text": "The elevation of Fernfield is 18 metres above sea level."}
+{"doc_id": "d000191", "entity_id": "town-03", "text": "Alderby is home to 56026 residents."}
+{"doc_id": "d000192", "entity_id": "town-03", "text": "The founding of Alderby dates to 1870."}
+{"doc_id": "d000193", "entity_id": "town-03", "text": "Hugo Wexford serves as the mayor of Alderby."}
+{"doc_id": "d000194", "entity_id": "town-03", "text": "Bram County is the county containing Alderby."}
+{"doc_id": "d000195", "entity_id": "town-03", "text": "The elevation of Alderby is 819 metres above sea level."}
+{"doc_id": "d000196", "entity_id": "town-04", "text": "Alderbury is home to 80530 residents."}
+{"doc_id": "d000197", "entity_id": "town-04", "text": "The founding of Alderbury dates to 1743."}
+{"doc_id": "d000198", "entity_id": "town-04", "text": "Noor Vane serves as the mayor of Alderbury."}
+{"doc_id": "d000199", "entity_id": "town-04", "text": "Mill County is the county containing Alderbury."}
+{"doc_id": "d000200", "entity_id": "town-04", "text": "The elevation of Alderbury is 1808 metres above sea level."}
+{"doc_id": "d000201", "entity_id": "town-05", "text": "Inverstead is home to 26145 residents."}
+{"doc_id": "d000202", "entity_id": "town-05", "text": "The founding of Inverstead dates to 1872."}
+{"doc_id": "d000203", "entity_id": "town-05", "text": "Ulf Beltran serves as the mayor of Inverstead."}
+{"doc_id": "d000204", "entity_id": "town-05", "text": "Kelver County is the county containing Inverstead."}
+{"doc_id": "d000205", "entity_id": "town-05", "text": "The elevation of Inverstead is 1867 metres above sea level."}
+{"doc_id": "d000206", "entity_id": "town-06", "text": "Millbrook is home to 32577 residents."}
+{"doc_id": "d000207", "entity_id": "town-06", "text": "The founding of Millbrook dates to 1935."}
+{"doc_id": "d000208", "entity_id": "town-06", "text": "Felix Rennert serves as the mayor of Millbrook."}
+{"doc_id": "d000209", "entity_id": "town-06", "text": "Dun County is the county containing Millbrook."}
+{"doc_id": "d000210", "entity_id": "town-06", "text": "The elevation of Millbrook is 2243 metres above sea level."}
+{"doc_id": "d000211", "entity_id": "town-07", "text": "Millbridge is home to 68277 residents."}
+{"doc_id": "d000212", "entity_id": "town-07", "text": "The founding of Millbridge dates to 1791."}
+{"doc_id": "d000213", "entity_id": "town-07", "text": "Sara Korholm serves as the mayor of Millbridge."}
+{"doc_id": "d000214", "entity_id": "town-07", "text": "Dun County is the county containing Millbridge."}
+{"doc_id": "d000215", "entity_id": "town-07", "text": "The elevation of Millbridge is 301 metres above sea level."}
+{"doc_id": "d000216", "entity_id": "town-08", "text": "Kelverton is home to 7810 residents."}
+{"doc_id": "d000217", "entity_id": "town-08", "text": "The founding of Kelverton dates to 1809."}
+{"doc_id": "d000218", "entity_id": "town-08", "text": "Felix Solberg serves as the mayor of Kelverton."}
+{"doc_id": "d000219", "entity_id": "town-08", "text": "Fern County is the county containing Kelverton."}
+{"doc_id": "d000220", "entity_id": "town-08", "text": "The elevation of Kelverton is 1418 metres above sea level."}
+{"doc_id": "d000221", "entity_id": "town-09", "text": "Bramleigh is home to 94135 residents."}
+{"doc_id": "d000222", "entity_id": "town-09", "text": "The founding of Bramleigh dates to 1792."}
+{"doc_id": "d000223", "entity_id": "town-09", "text": "Tomas Nandakumar serves as the mayor of Bramleigh."}
+{"doc_id": "d000224", "entity_id": "town-09", "text": "Dun County is the county containing Bramleigh."}
+{"doc_id": "d000225", "entity_id": "town-09", "text": "The elevation of Bramleigh is 1234 metres above sea level."}
+{"doc_id": "d000226", "entity_id": "company-01", "text": "Noor Granto serves as chief executive of Luminor Holdings."}
+{"doc_id": "d000227", "entity_id": "company-01", "text": "The workforce of Luminor Holdings numbers 9985 employees."}
+{"doc_id": "d000228", "entity_id": "company-01", "text": "The founding of Luminor Holdings dates to 1940."}
+{"doc_id": "d000229", "entity_id": "company-01", "text": "The headquarters of Luminor Holdings is in Inverstead."}
+{"doc_id": "d000230", "entity_id": "company-01", "text": "Luminor Holdings is best known for its flagship product, the Kelvin Chair."}
+{"doc_id": "d000231", "entity_id": "company-02", "text": "Noor Haddad serves as chief executive of Corvane Holdings."}
+{"doc_id": "d000232", "entity_id": "company-02", "text": "The workforce of Corvane Holdings numbers 36622 employees."}
+{"doc_id": "d000233", "entity_id": "company-02", "text": "The founding of Corvane Holdings dates to 2002."}
+{"doc_id": "d000234", "entity_id": "company-02", "text": "The headquarters of Corvane Holdings is in Bramleigh."}
+{"doc_id": "d000235", "entity_id": "company-02", "text": "Corvane Holdings is best known for its flagship product, the Lumen Desk."}
+{"doc_id": "d000236", "entity_id": "company-03", "text": "Hugo Lindqvist serves as chief executive of Corvale Holdings."}
+{"doc_id": "d000237", "entity_id": "company-03", "text": "The workforce of Corvale Holdings numbers 47310 employees."}
+{"doc_id": "d000238", "entity_id": "company-03", "text": "The founding of Corvale Holdings dates to 1959."}
+{"doc_id": "d000239", "entity_id": "company-03", "text": "The headquarters of Corvale Holdings is in Bramleigh."}
+{"doc_id": "d000240", "entity_id": "company-03", "text": "Corvale Holdings is best known for its flagship product, the Nimbus Shelf."}
+{"doc_id": "d000241", "entity_id": "company-04", "text": "Ulf Vane serves as chief executive of Norvanta Systems."}
+{"doc_id": "d000242", "entity_id": "company-04", "text": "The workforce of Norvanta Systems numbers 16980 employees."}
+{"doc_id": "d000243", "entity_id": "company-04", "text": "The founding of Norvanta Systems dates to 2012."}
+{"doc_id": "d000244", "entity_id": "company-04", "text": "The headquarters of Norvanta Systems is in Fernfield."}
+{"doc_id": "d000245", "entity_id": "company-04", "text": "Norvanta Systems is best known for its flagship product, the Nimbus Heater."}
+{"doc_id": "d000246", "entity_id": "company-05", "text": "Lena Lindqvist serves as chief executive of Helixora Labs."}
+{"doc_id": "d000247", "entity_id": "company-05", "text": "The workforce of Helixora Labs numbers 19810 employees."}
+{"doc_id": "d000248", "entity_id": "company-05", "text": "The founding of Helixora Labs dates to 2011."}
+{"doc_id": "d000249", "entity_id": "company-05", "text": "The headquarters of Helixora Labs is in Kelverton."}
+{"doc_id": "d000250", "entity_id": "company-05", "text": "Helixora Labs is best known for its flagship product, the Velora Mug."}
+{"doc_id": "d000251", "entity_id": "company-06", "text": "Sara Granto serves as chief executive of Quantia Group."}
+{"doc_id": "d000252", "entity_id": "company-06", "text": "The workforce of Quantia Group numbers 6146 employees."}
+{"doc_id": "d000253", "entity_id": "company-06", "text": "The founding of Quantia Group dates to 1946."}
+{"doc_id": "d000254", "entity_id": "company-06", "text": "The headquarters of Quantia Group is in Alderby."}
+{"doc_id": "d000255", "entity_id": "company-06", "text": "Quantia Group is best known for its flagship product, the Tempo Heater."}
+{"doc_id": "d000256", "entity_id": "company-07", "text": "Aiko Arnaud serves as chief executive of Bellmere Foods."}
+{"doc_id": "d000257", "entity_id": "company-07", "text": "The workforce of Bellmere Foods numbers 15448 employees."}
+{"doc_id": "d000258", "entity_id": "company-07", "text": "The founding of Bellmere Foods dates to 1990."}
+{"doc_id": "d000259", "entity_id": "company-07", "text": "The headquarters of Bellmere Foods is in Fernfield."}
+{"doc_id": "d000260", "entity_id": "company-07", "text": "Bellmere Foods is best known for its flagship product, the Alder Chair."}
+{"doc_id": "d000261", "entity_id": "company-08", "text": "Ines Nandakumar serves as chief executive of Ostara Energy."}
+{"doc_id": "d000262", "entity_id": "company-08", "text": "The workforce of Ostara Energy numbers 21537 employees."}
+{"doc_id": "d000263", "entity_id": "company-08", "text": "The founding of Ostara Energy dates to 1973."}
+{"doc_id": "d000264", "entity_id": "company-08", "text": "The headquarters of Ostara Energy is in Millbridge."}
+{"doc_id": "d000265", "entity_id": "company-08", "text": "Ostara Energy is best known for its flagship product, the Alder Desk."}
+{"doc_id": "d000266", "entity_id": "company-09", "text": "Ulf Solberg serves as chief executive of Trivane Logistics."}
+{"doc_id": "d000267", "entity_id": "company-09", "text": "The workforce of Trivane Logistics numbers 40845 employees."}
+{"doc_id": "d000268", "entity_id": "company-09", "text": "The founding of Trivane Logistics dates to 1991."}
+{"doc_id": "d000269", "entity_id": "company-09", "text": "The headquarters of Trivane Logistics is in Millbridge."}
+{"doc_id": "d000270", "entity_id": "company-09", "text": "Trivane Logistics is best known for its flagship product, the Lumen Heater."}
+{"doc_id": "d000271", "entity_id": "product-01", "text": "Quantia Group is the manufacturer of the Pulse Heater."}
+{"doc_id": "d000272", "entity_id": "product-01", "text": "The Pulse Heater costs 1732 US dollars."}
+{"doc_id": "d000273", "entity_id": "product-01", "text": "The Pulse Heater first went on sale in 2018."}
+{"doc_id": "d000274", "entity_id": "product-01", "text": "The weight of the Pulse Heater is 6332 grams."}
+{"doc_id": "d000275", "entity_id": "product-01", "text": "The Pulse Heater is categorised as outdoor."}
+{"doc_id": "d000276", "entity_id": "product-02", "text": "Bellmere Foods is the manufacturer of the Pulse Healer."}
+{"doc_id": "d000277", "entity_id": "product-02", "text": "The Pulse Healer costs 897 US dollars."}
+{"doc_id": "d000278", "entity_id": "product-02", "text": "The Pulse Healer first went on sale in 2024."}
+{"doc_id": "d000279", "entity_id": "product-02", "text": "The weight of the Pulse Healer is 9324 grams."}
+{"doc_id": "d000280", "entity_id": "product-02", "text": "The Pulse Healer is categorised as outdoor."}
+{"doc_id": "d000281", "entity_id": "product-03", "text": "Ostara Energy is the manufacturer of the Juniper Chair."}
+{"doc_id": "d000282", "entity_id": "product-03", "text": "The Juniper Chair costs 2189 US dollars."}
+{"doc_id": "d000283", "entity_id": "product-03", "text": "The Juniper Chair first went on sale in 2020."}
+{"doc_id": "d000284", "entity_id": "product-03", "text": "The weight of the Juniper Chair is 11041 grams."}
+{"doc_id": "d000285", "entity_id": "product-03", "text": "The Juniper Chair is categorised as kitchen."}
+{"doc_id": "d000286", "entity_id": "product-04", "text": "Corvale Holdings is the manufacturer of the Juniper Table."}
+{"doc_id": "d000287", "entity_id": "product-04", "text": "The Juniper Table costs 1552 US dollars."}
+{"doc_id": "d000288", "entity_id": "product-04", "text": "The Juniper Table first went on sale in 2017."}
+{"doc_id": "d000289", "entity_id": "product-04", "text": "The weight of the Juniper Table is 5766 grams."}
+{"doc_id": "d000290", "entity_id": "product-04", "text": "The Juniper Table is categorised as furniture."}
+{"doc_id": "d000291", "entity_id": "product-05", "text": "Norvanta Systems is the manufacturer of the Nimbus Kettle."}
+{"doc_id": "d000292", "entity_id": "product-05", "text": "The Nimbus Kettle costs 367 US dollars."}
+{"doc_id": "d000293", "entity_id": "product-05", "text": "The Nimbus Kettle first went on sale in 2016."}
+{"doc_id": "d000294", "entity_id": "product-05", "text": "The weight of the Nimbus Kettle is 637 grams."}
+{"doc_id": "d000295", "entity_id": "product-05", "text": "The Nimbus Kettle is categorised as heating."}
+{"doc_id": "d000296", "entity_id": "product-06", "text": "Quantia Group is the manufacturer of the Aero Mug."}
+{"doc_id": "d000297", "entity_id": "product-06", "text": "The Aero Mug costs 1831 US dollars."}
+{"doc_id": "d000298", "entity_id": "product-06", "text": "The Aero Mug first went on sale in 2015."}
+{"doc_id": "d000299", "entity_id": "product-06", "text": "The weight of the Aero Mug is 8986 grams."}
+{"doc_id": "d000300", "entity_id": "product-06", "text": "The Aero Mug is categorised as heating."}
+{"doc_id": "d000301", "entity_id": "product-07", "text": "Luminor Holdings is the manufacturer of the Tempo Clock."}
+{"doc_id": "d000302", "entity_id": "product-07", "text": "The Tempo Clock costs 535 US dollars."}
+{"doc_id": "d000303", "entity_id": "product-07", "text": "The Tempo Clock first went on sale in 2018."}
+{"doc_id": "d000304", "entity_id": "product-07", "text": "The weight of the Tempo Clock is 3528 grams."}
+{"doc_id": "d000305", "entity_id": "product-07", "text": "The Tempo Clock is categorised as audio."}
+{"doc_id": "d000306", "entity_id": "product-08", "text": "Corvane Holdings is the manufacturer of the Lumen Desk."}
+{"doc_id": "d000307", "entity_id": "product-08", "text": "The Lumen Desk costs 498 US dollars."}
+{"doc_id": "d000308", "entity_id": "product-08", "text": "The Lumen Desk first went on sale in 2024."}
+{"doc_id": "d000309", "entity_id": "product-08", "text": "The weight of the Lumen Desk is 8809 grams."}
+{"doc_id": "d000310", "entity_id": "product-08", "text": "The Lumen Desk is categorised as heating."}
+{"doc_id": "d000311", "entity_id": "product-09", "text": "Ostara Energy is the manufacturer of the Orbit Fan."}
+{"doc_id": "d000312", "entity_id": "product-09", "text": "The Orbit Fan costs 956 US dollars."}
+{"doc_id": "d000313", "entity_id": "product-09", "text": "The Orbit Fan first went on sale in 2026."}
+{"doc_id": "d000314", "entity_id": "product-09", "text": "The weight of the Orbit Fan is 9870 grams."}
+{"doc_id": "d000315", "entity_id": "product-09", "text": "The Orbit Fan is categorised as furniture."}
+{"doc_id": "d000316", "entity_id": "person-01", "text": "The occupation recorded for Ulf Korholm is pilot."}
+{"doc_id": "d000317", "entity_id": "person-01", "text": "The birth year of Ulf Korholm is 1975."}
+{"doc_id": "d000318", "entity_id": "person-01", "text": "Ulf Korholm is originally from Millbrook."}
+{"doc_id": "d000319", "entity_id": "person-01", "text": "Ulf Korholm works for Trivane Logistics."}
+{"doc_id": "d000320", "entity_id": "person-01", "text": "The professional field of Ulf Korholm is hydrology."}
+{"doc_id": "d000321", "entity_id": "person-02", "text": "The occupation recorded for Rhea Wexford is teacher."}
+{"doc_id": "d000322", "entity_id": "person-02", "text": "The birth year of Rhea Wexford is 1958."}
+{"doc_id": "d000323", "entity_id": "person-02", "text": "Rhea Wexford is originally from Kelverton."}
+{"doc_id": "d000324", "entity_id": "person-02", "text": "Rhea Wexford works for Ostara Energy."}
+{"doc_id": "d000325", "entity_id": "person-02", "text": "The professional field of Rhea Wexford is robotics."}
+{"doc_id": "d000326", "entity_id": "person-03", "text": "The occupation recorded for Aiko Granto is farmer."}
+{"doc_id": "d000327", "entity_id": "person-03", "text": "The birth year of Aiko Granto is 1982."}
+{"doc_id": "d000328", "entity_id": "person-03", "text": "Aiko Granto is originally from Alderbury."}
+{"doc_id": "d000329", "entity_id": "person-03", "text": "Aiko Granto works for Trivane Logistics."}
+{"doc_id": "d000330", "entity_id": "person-03", "text": "The professional field of Aiko Granto is hydrology."}
+{"doc_id": "d000331", "entity_id": "person-04", "text": "The occupation recorded for Maren Solberg is engineer."}
+{"doc_id": "d000332", "entity_id": "person-04", "text": "The birth year of Maren Solberg is 1979."}
+{"doc_id": "d000333", "entity_id": "person-04", "text": "Maren Solberg is originally from Millbridge."}
+{"doc_id": "d000334", "entity_id": "person-04", "text": "Maren Solberg works for Bellmere Foods."}
+{"doc_id": "d000335", "entity_id": "person-04", "text": "The professional field of Maren Solberg is hydrology."}
+{"doc_id": "d000336", "entity_id": "person-05", "text": "The occupation recorded for Tomas Lindqvist is teacher."}
+{"doc_id": "d000337", "entity_id": "person-05", "text": "The birth year of Tomas Lindqvist is 1966."}
+{"doc_id": "d000338", "entity_id": "person-05", "text": "Tomas Lindqvist is originally from Alderbury."}
+{"doc_id": "d000339", "entity_id": "person-05", "text": "Tomas Lindqvist works for Corvane Holdings."}
+{"doc_id": "d000340", "entity_id": "person-05", "text": "The professional field of Tomas Lindqvist is acoustics."}
+{"doc_id": "d000341", "entity_id": "person-06", "text": "The occupation recorded for Sara Lindqvist is librarian."}
+{"doc_id": "d000342", "entity_id": "person-06", "text": "The birth year of Sara Lindqvist is 2000."}
+{"doc_id": "d000343", "entity_id": "person-06", "text": "Sara Lindqvist is originally from Millbridge."}
+{"doc_id": "d000344", "entity_id": "person-06", "text": "Sara Lindqvist works for Ostara Energy."}
+{"doc_id": "d000345", "entity_id": "person-06", "text": "The professional field of Sara Lindqvist is oncology."}
+{"doc_id": "d000346", "entity_id": "person-07", "text": "The occupation recorded for Priya Nandakumar is farmer."}
+{"doc_id": "d000347", "entity_id": "person-07", "text": "The birth year of Priya Nandakumar is 1971."}
+{"doc_id": "d000348", "entity_id": "person-07", "text": "Priya Nandakumar is originally from Fernford."}
+{"doc_id": "d000349", "entity_id": "person-07", "text": "Priya Nandakumar works for Bellmere Foods."}
+{"doc_id": "d000350", "entity_id": "person-07", "text": "The professional field of Priya Nandakumar is linguistics."}
+{"doc_id": "d000351", "entity_id": "person-08", "text": "The occupation recorded for Elias Vane is librarian."}
+{"doc_id": "d000352", "entity_id": "person-08", "text": "The birth year of Elias Vane is 1965."}
+{"doc_id": "d000353", "entity_id": "person-08", "text": "Elias Vane is originally from Alderby."}
+{"doc_id": "d000354", "entity_id": "person-08", "text": "Elias Vane works for Corvale Holdings."}
+{"doc_id": "d000355", "entity_id": "person-08", "text": "The professional field of Elias Vane is hydrology."}
+{"doc_id": "d000356", "entity_id": "person-09", "text": "The occupation recorded for Noor Haddad is librarian."}
+{"doc_id": "d000357", "entity_id": "person-09", "text": "The birth year of Noor Haddad is 1983."}
+{"doc_id": "d000358", "entity_id": "person-09", "text": "Noor Haddad is originally from Alderby."}
+{"doc_id": "d000359", "entity_id": "person-09", "text": "Noor Haddad works for Helixora Labs."}
+{"doc_id": "d000360", "entity_id": "person-09", "text": "The professional field of Noor Haddad is oncology."}
+{"doc_id": "d000361", "entity_id": "company-01", "text": "The chief executive of Luminor Holdings is Noor Granto. Luminor Holdings employs 9985 people. Luminor Holdings was founded in 1940. Luminor Holdings is headquartered in Inverstead. The flagship product of Luminor Holdings is the Kelvin Chair."}
+{"doc_id": "d000362", "entity_id": "company-02", "text": "The chief executive of Corvane Holdings is Noor Haddad. Corvane Holdings employs 36622 people. Corvane Holdings was founded in 2002. Corvane Holdings is headquartered in Bramleigh. The flagship product of Corvane Holdings is the Lumen Desk."}
+{"doc_id": "d000363", "entity_id": "company-03", "text": "The chief executive of Corvale Holdings is Hugo Lindqvist. Corvale Holdings employs 47310 people. Corvale Holdings was founded in 1959. Corvale Holdings is headquartered in Bramleigh. The flagship product of Corvale Holdings is the Nimbus Shelf."}
+{"doc_id": "d000364", "entity_id": "company-04", "text": "The chief executive of Norvanta Systems is Ulf Vane. Norvanta Systems employs 16980 people. Norvanta Systems was founded in 2012. Norvanta Systems is headquartered in Fernfield. The flagship product of Norvanta Systems is the Nimbus Heater."}
+{"doc_id": "d000365", "entity_id": "company-05", "text": "The chief executive of Helixora Labs is Lena Lindqvist. Helixora Labs employs 19810 people. Helixora Labs was founded in 2011. Helixora Labs is headquartered in Kelverton. The flagship product of Helixora Labs is the Velora Mug."}
+{"doc_id": "d000366", "entity_id": "company-06", "text": "The chief executive of Quantia Group is Sara Granto. Quantia Group employs 6146 people. Quantia Group was founded in 1946. Quantia Group is headquartered in Alderby. The flagship product of Quantia Group is the Tempo Heater."}
+{"doc_id": "d000367", "entity_id": "company-07", "text": "The chief executive of Bellmere Foods is Aiko Arnaud. Bellmere Foods employs 15448 people. Bellmere Foods was founded in 1990. Bellmere Foods is headquartered in Fernfield. The flagship product of Bellmere Foods is the Alder Chair."}
+{"doc_id": "d000368", "entity_id": "company-08", "text": "The chief executive of Ostara Energy is Ines Nandakumar. Ostara Energy employs 21537 people. Ostara Energy was founded in 1973. Ostara Energy is headquartered in Millbridge. The flagship product of Ostara Energy is the Alder Desk."}
+{"doc_id": "d000369", "entity_id": "company-09", "text": "The chief executive of Trivane Logistics is Ulf Solberg. Trivane Logistics employs 40845 people. Trivane Logistics was founded in 1991. Trivane Logistics is headquartered in Millbridge. The flagship product of Trivane Logistics is the Lumen Heater."}
+{"doc_id": "d000370", "entity_id": "person-01", "text": "Ulf Korholm's occupation is listed as pilot. Ulf Korholm was born in 1975. Ulf Korholm's hometown is Millbrook. Ulf Korholm is employed by Trivane Logistics. Ulf Korholm works in the field of hydrology."}
+{"doc_id": "d000371", "entity_id": "person-02", "text": "Rhea Wexford's occupation is listed as teacher. Rhea Wexford was born in 1958. Rhea Wexford's hometown is Kelverton. Rhea Wexford is employed by Ostara Energy. Rhea Wexford works in the field of robotics."}
+{"doc_id": "d000372", "entity_id": "person-03", "text": "Aiko Granto's occupation is listed as farmer. Aiko Granto was born in 1982. Aiko Granto's hometown is Alderbury. Aiko Granto is employed by Trivane Logistics. Aiko Granto works in the field of hydrology."}
+{"doc_id": "d000373", "entity_id": "person-04", "text": "Maren Solberg's occupation is listed as engineer. Maren Solberg was born in 1979. Maren Solberg's hometown is Millbridge. Maren Solberg is employed by Bellmere Foods. Maren Solberg works in the field of hydrology."}
+{"doc_id": "d000374", "entity_id": "person-05", "text": "Tomas Lindqvist's occupation is listed as teacher. Tomas Lindqvist was born in 1966. Tomas Lindqvist's hometown is Alderbury. Tomas Lindqvist is employed by Corvane Holdings. Tomas Lindqvist works in the field of acoustics."}
+{"doc_id": "d000375", "entity_id": "person-06", "text": "Sara Lindqvist's occupation is listed as librarian. Sara Lindqvist was born in 2000. Sara Lindqvist's hometown is Millbridge. Sara Lindqvist is employed by Ostara Energy. Sara Lindqvist works in the field of oncology."}
+{"doc_id": "d000376", "entity_id": "person-07", "text": "Priya Nandakumar's occupation is listed as farmer. Priya Nandakumar was born in 1971. Priya Nandakumar's hometown is Fernford. Priya Nandakumar is employed by Bellmere Foods. Priya Nandakumar works in the field of linguistics."}
+{"doc_id": "d000377", "entity_id": "person-08", "text": "Elias Vane's occupation is listed as librarian. Elias Vane was born in 1965. Elias Vane's hometown is Alderby. Elias Vane is employed by Corvale Holdings. Elias Vane works in the field of hydrology."}
+{"doc_id": "d000378", "entity_id": "person-09", "text": "Noor Haddad's occupation is listed as librarian. Noor Haddad was born in 1983. Noor Haddad's hometown is Alderby. Noor Haddad is employed by Helixora Labs. Noor Haddad works in the field of oncology."}
+{"doc_id": "d000379", "entity_id": "product-01", "text": "The Pulse Heater is manufactured by Quantia Group. The Pulse Heater is priced at 1732 US dollars. The Pulse Heater was released in 2018. The Pulse Heater weighs 6332 grams. The Pulse Heater belongs to the outdoor category."}
+{"doc_id": "d000380", "entity_id": "product-02", "text": "The Pulse Healer is manufactured by Bellmere Foods. The Pulse Healer is priced at 897 US dollars. The Pulse Healer was released in 2024. The Pulse Healer weighs 9324 grams. The Pulse Healer belongs to the outdoor category."}
+{"doc_id": "d000381", "entity_id": "product-03", "text": "The Juniper Chair is manufactured by Ostara Energy. The Juniper Chair is priced at 2189 US dollars. The Juniper Chair was released in 2020. The Juniper Chair weighs 11041 grams. The Juniper Chair belongs to the kitchen category."}
+{"doc_id": "d000382", "entity_id": "product-04", "text": "The Juniper Table is manufactured by Corvale Holdings. The Juniper Table is priced at 1552 US dollars. The Juniper Table was released in 2017. The Juniper Table weighs 5766 grams. The Juniper Table belongs to the furniture category."}
+{"doc_id": "d000383", "entity_id": "product-05", "text": "The Nimbus Kettle is manufactured by Norvanta Systems. The Nimbus Kettle is priced at 367 US dollars. The Nimbus Kettle was released in 2016. The Nimbus Kettle weighs 637 grams. The Nimbus Kettle belongs to the heating category."}
+{"doc_id": "d000384", "entity_id": "product-06", "text": "The Aero Mug is manufactured by Quantia Group. The Aero Mug is priced at 1831 US dollars. The Aero Mug was released in 2015. The Aero Mug weighs 8986 grams. The Aero Mug belongs to the heating category."}
+{"doc_id": "d000385", "entity_id": "product-07", "text": "The Tempo Clock is manufactured by Luminor Holdings. The Tempo Clock is priced at 535 US dollars. The Tempo Clock was released in 2018. The Tempo Clock weighs 3528 grams. The Tempo Clock belongs to the audio category."}
+{"doc_id": "d000386", "entity_id": "product-08", "text": "The Lumen Desk is manufactured by Corvane Holdings. The Lumen Desk is priced at 498 US dollars. The Lumen Desk was released in 2024. The Lumen Desk weighs 8809 grams. The Lumen Desk belongs to the heating category."}
+{"doc_id": "d000387", "entity_id": "product-09", "text": "The Orbit Fan is manufactured by Ostara Energy. The Orbit Fan is priced at 956 US dollars. The Orbit Fan was released in 2026. The Orbit Fan weighs 9870 grams. The Orbit Fan belongs to the furniture category."}
+{"doc_id": "d000388", "entity_id": "town-01", "text": "The population of Fernford is 52411. Fernford was founded in 1685. The mayor of Fernford is Noor Granto. Fernford is located in Ost County. Fernford sits at an elevation of 707 metres."}
+{"doc_id": "d000389", "entity_id": "town-02", "text": "The population of Fernfield is 84497. Fernfield was founded in 1680. The mayor of Fernfield is Omar Beltran. Fernfield is located in Ost County. Fernfield sits at an elevation of 18 metres."}
+{"doc_id": "d000390", "entity_id": "town-03", "text": "The population of Alderby is 56026. Alderby was founded in 1870. The mayor of Alderby is Hugo Wexford. Alderby is located in Bram County. Alderby sits at an elevation of 819 metres."}
+{"doc_id": "d000391", "entity_id": "town-04", "text": "The population of Alderbury is 80530. Alderbury was founded in 1743. The mayor of Alderbury is Noor Vane. Alderbury is located in Mill County. Alderbury sits at an elevation of 1808 metres."}
+{"doc_id": "d000392", "entity_id": "town-05", "text": "The population of Inverstead is 26145. Inverstead was founded in 1872. The mayor of Inverstead is Ulf Beltran. Inverstead is located in Kelver County. Inverstead sits at an elevation of 1867 metres."}
+{"doc_id": "d000393", "entity_id": "town-06", "text": "The population of Millbrook is 32577. Millbrook was founded in 1935. The mayor of Millbrook is Felix Rennert. Millbrook is located in Dun County. Millbrook sits at an elevation of 2243 metres."}
+{"doc_id": "d000394", "entity_id": "town-07", "text": "The population of Millbridge is 68277. Millbridge was founded in 1791. The mayor of Millbridge is Sara Korholm. Millbridge is located in Dun County. Millbridge sits at an elevation of 301 metres."}
+{"doc_id": "d000395", "entity_id": "town-08", "text": "The population of Kelverton is 7810. Kelverton was founded in 1809. The mayor of Kelverton is Felix Solberg. Kelverton is located in Fern County. Kelverton sits at an elevation of 1418 metres."}
+{"doc_id": "d000396", "entity_id": "town-09", "text": "The population of Bramleigh is 94135. Bramleigh was founded in 1792. The mayor of Bramleigh is Tomas Nandakumar. Bramleigh is located in Dun County. Bramleigh sits at an elevation of 1234 metres."}
+{"doc_id": "d000397", "entity_id": "company-01", "text": "Luminor Holdings sponsors a local youth coding club and an annual charity run."}
+{"doc_id": "d000398", "entity_id": "company-01", "text": "Staff at Luminor Holdings volunteer at community events throughout the year."}
+{"doc_id": "d000399", "entity_id": "company-02", "text": "Corvane Holdings sponsors a local youth coding club and an annual charity run."}
+{"doc_id": "d000400", "entity_id": "company-02", "text": "Staff at Corvane Holdings volunteer at community events throughout the year."}
+{"doc_id": "d000401", "entity_id": "company-03", "text": "Corvale Holdings sponsors a local youth coding club and an annual charity run."}
+{"doc_id": "d000402", "entity_id": "company-03", "text": "Staff at Corvale Holdings volunteer at community events throughout the year."}
+{"doc_id": "d000403", "entity_id": "company-04", "text": "Norvanta Systems sponsors a local youth coding club and an annual charity run."}
+{"doc_id": "d000404", "entity_id": "company-04", "text": "Staff at Norvanta Systems volunteer at community events throughout the year."}
+{"doc_id": "d000405", "entity_id": "company-05", "text": "Helixora Labs sponsors a local youth coding club and an annual charity run."}
+{"doc_id": "d000406", "entity_id": "company-05", "text": "Staff at Helixora Labs volunteer at community events throughout the year."}
+{"doc_id": "d000407", "entity_id": "company-06", "text": "Quantia Group sponsors a local youth coding club and an annual charity run."}
+{"doc_id": "d000408", "entity_id": "company-06", "text": "Staff at Quantia Group volunteer at community events throughout the year."}
+{"doc_id": "d000409", "entity_id": "company-07", "text": "Bellmere Foods sponsors a local youth coding club and an annual charity run."}
+{"doc_id": "d000410", "entity_id": "company-07", "text": "Staff at Bellmere Foods volunteer at community events throughout the year."}
+{"doc_id": "d000411", "entity_id": "company-08", "text": "Ostara Energy sponsors a local youth coding club and an annual charity run."}
+{"doc_id": "d000412", "entity_id": "company-08", "text": "Staff at Ostara Energy volunteer at community events throughout the year."}
+{"doc_id": "d000413", "entity_id": "company-09", "text": "Trivane Logistics sponsors a local youth coding club and an annual charity run."}
+{"doc_id": "d000414", "entity_id": "company-09", "text": "Staff at Trivane Logistics volunteer at community events throughout the year."}
+{"doc_id": "d000415", "entity_id": "person-01", "text": "Ulf Korholm enjoys hiking and photography on weekends."}
+{"doc_id": "d000416", "entity_id": "person-01", "text": "Ulf Korholm volunteers at the community library on Saturdays."}
+{"doc_id": "d000417", "entity_id": "person-02", "text": "Rhea Wexford enjoys hiking and photography on weekends."}
+{"doc_id": "d000418", "entity_id": "person-02", "text": "Rhea Wexford volunteers at the community library on Saturdays."}
+{"doc_id": "d000419", "entity_id": "person-03", "text": "Aiko Granto enjoys hiking and photography on weekends."}
+{"doc_id": "d000420", "entity_id": "person-03", "text": "Aiko Granto volunteers at the community library on Saturdays."}
+{"doc_id": "d000421", "entity_id": "person-04", "text": "Maren Solberg enjoys hiking and photography on weekends."}
+{"doc_id": "d000422", "entity_id": "person-04", "text": "Maren Solberg volunteers at the community library on Saturdays."}
+{"doc_id": "d000423", "entity_id": "person-05", "text": "Tomas Lindqvist enjoys hiking and photography on weekends."}
+{"doc_id": "d000424", "entity_id": "person-05", "text": "Tomas Lindqvist volunteers at the community library on Saturdays."}
+{"doc_id": "d000425", "entity_id": "person-06", "text": "Sara Lindqvist enjoys hiking and photography on weekends."}
+{"doc_id": "d000426", "entity_id": "person-06", "text": "Sara Lindqvist volunteers at the community library on Saturdays."}
+{"doc_id": "d000427", "entity_id": "person-07", "text": "Priya Nandakumar enjoys hiking and photography on weekends."}
+{"doc_id": "d000428", "entity_id": "person-07", "text": "Priya Nandakumar volunteers at the community library on Saturdays."}
+{"doc_id": "d000429", "entity_id": "person-08", "text": "Elias Vane enjoys hiking and photography on weekends."}
+{"doc_id": "d000430", "entity_id": "person-08", "text": "Elias Vane volunteers at the community library on Saturdays."}
+{"doc_id": "d000431", "entity_id": "person-09", "text": "Noor Haddad enjoys hiking and photography on weekends."}
+{"doc_id": "d000432", "entity_id": "person-09", "text": "Noor Haddad volunteers at the community library on Saturdays."}
+{"doc_id": "d000433", "entity_id": "product-01", "text": "The Pulse Heater comes with a warranty and a printed user guide."}
+{"doc_id": "d000434", "entity_id": "product-01", "text": "Owners of the Pulse Heater often recommend it to friends and family."}
+{"doc_id": "d000435", "entity_id": "product-02", "text": "The Pulse Healer comes with a warranty and a printed user guide."}
+{"doc_id": "d000436", "entity_id": "product-02", "text": "Owners of the Pulse Healer often recommend it to friends and family."}
+{"doc_id": "d000437", "entity_id": "product-03", "text": "The Juniper Chair comes with a warranty and a printed user guide."}
+{"doc_id": "d000438", "entity_id": "product-03", "text": "Owners of the Juniper Chair often recommend it to friends and family."}
+{"doc_id": "d000439", "entity_id": "product-04", "text": "The Juniper Table comes with a warranty and a printed user guide."}
+{"doc_id": "d000440", "entity_id": "product-04", "text": "Owners of the Juniper Table often recommend it to friends and family."}
+{"doc_id": "d000441", "entity_id": "product-05", "text": "The Nimbus Kettle comes with a warranty and a printed user guide."}
+{"doc_id": "d000442", "entity_id": "product-05", "text": "Owners of the Nimbus Kettle often recommend it to friends and family."}
+{"doc_id": "d000443", "entity_id": "product-06", "text": "The Aero Mug comes with a warranty and a printed user guide."}
+{"doc_id": "d000444", "entity_id": "product-06", "text": "Owners of the Aero Mug often recommend it to friends and family."}
+{"doc_id": "d000445", "entity_id": "product-07", "text": "The Tempo Clock comes with a warranty and a printed user guide."}
+{"doc_id": "d000446", "entity_id": "product-07", "text": "Owners of the Tempo Clock often recommend it to friends and family."}
+{"doc_id": "d000447", "entity_id": "product-08", "text": "The Lumen Desk comes with a warranty and a printed user guide."}
+{"doc_id": "d000448", "entity_id": "product-08", "text": "Owners of the Lumen Desk often recommend it to friends and family."}
+{"doc_id": "d000449", "entity_id": "product-09", "text": "The Orbit Fan comes with a warranty and a printed user guide."}
+{"doc_id": "d000450", "entity_id": "product-09", "text": "Owners of the Orbit Fan often recommend it to friends and family."}
+{"doc_id": "d000451", "entity_id": "town-01", "text": "Fernford hosts a weekly market that draws visitors from the surrounding countryside."}
+{"doc_id": "d000452", "entity_id": "town-01", "text": "Fernford is known for its quiet streets and a popular annual fair."}
+{"doc_id": "d000453", "entity_id": "town-02", "text": "Fernfield hosts a weekly market that draws visitors from the surrounding countryside."}
+{"doc_id": "d000454", "entity_id": "town-02", "text": "Fernfield is known for its quiet streets and a popular annual fair."}
+{"doc_id": "d000455", "entity_id": "town-03", "text": "Alderby hosts a weekly market that draws visitors from the surrounding countryside."}
+{"doc_id": "d000456", "entity_id": "town-03", "text": "Alderby is known for its quiet streets and a popular annual fair."}
+{"doc_id": "d000457", "entity_id": "town-04", "text": "Alderbury hosts a weekly market that draws visitors from the surrounding countryside."}
+{"doc_id": "d000458", "entity_id": "town-04", "text": "Alderbury is known for its quiet streets and a popular annual fair."}
+{"doc_id": "d000459", "entity_id": "town-05", "text": "Inverstead hosts a weekly market that draws visitors from the surrounding countryside."}
+{"doc_id": "d000460", "entity_id": "town-05", "text": "Inverstead is known for its quiet streets and a popular annual fair."}
+{"doc_id": "d000461", "entity_id": "town-06", "text": "Millbrook hosts a weekly market that draws visitors from the surrounding countryside."}
+{"doc_id": "d000462", "entity_id": "town-06", "text": "Millbrook is known for its quiet streets and a popular annual fair."}
+{"doc_id": "d000463", "entity_id": "town-07", "text": "Millbridge hosts a weekly market that draws visitors from the surrounding countryside."}
+{"doc_id": "d000464", "entity_id": "town-07", "text": "Millbridge is known for its quiet streets and a popular annual fair."}
+{"doc_id": "d000465", "entity_id": "town-08", "text": "Kelverton hosts a weekly market that draws visitors from the surrounding countryside."}
+{"doc_id": "d000466", "entity_id": "town-08", "text": "Kelverton is known for its quiet streets and a popular annual fair."}
+{"doc_id": "d000467", "entity_id": "town-09", "text": "Bramleigh hosts a weekly market that draws visitors from the surrounding countryside."}
+{"doc_id": "d000468", "entity_id": "town-09", "text": "Bramleigh is known for its quiet streets and a popular annual fair."}
+{"doc_id": "d000469", "entity_id": "town-02", "text": "The population of Fernfield is 52411."}
+{"doc_id": "d000470", "entity_id": "town-02", "text": "Fernfield was founded in 1959."}
+{"doc_id": "d000471", "entity_id": "town-02", "text": "The mayor of Fernfield is Tomas Nandakumar."}
+{"doc_id": "d000472", "entity_id": "town-03", "text": "The population of Alderby is 32577."}
+{"doc_id": "d000473", "entity_id": "town-03", "text": "Alderby sits at an elevation of 2243 metres."}
+{"doc_id": "d000474", "entity_id": "town-04", "text": "Alderbury was founded in 2011."}
+{"doc_id": "d000475", "entity_id": "town-04", "text": "Alderbury is located in Ost County."}
+{"doc_id": "d000476", "entity_id": "town-04", "text": "Alderbury sits at an elevation of 1418 metres."}
+{"doc_id": "d000477", "entity_id": "town-05", "text": "The population of Inverstead is 56026."}
+{"doc_id": "d000478", "entity_id": "town-05", "text": "The mayor of Inverstead is Sara Korholm."}
+{"doc_id": "d000479", "entity_id": "town-05", "text": "Inverstead sits at an elevation of 1808 metres."}
+{"doc_id": "d000480", "entity_id": "town-06", "text": "The population of Millbrook is 68277."}
+{"doc_id": "d000481", "entity_id": "town-06", "text": "Millbrook was founded in 1946."}
+{"doc_id": "d000482", "entity_id": "town-06", "text": "The mayor of Millbrook is Omar Beltran."}
+{"doc_id": "d000483", "entity_id": "town-06", "text": "Millbrook is located in Ost County."}
+{"doc_id": "d000484", "entity_id": "town-06", "text": "Millbrook sits at an elevation of 707 metres."}
+{"doc_id": "d000485", "entity_id": "town-07", "text": "The population of Millbridge is 56026."}
+{"doc_id": "d000486", "entity_id": "town-07", "text": "Millbridge was founded in 2002."}
+{"doc_id": "d000487", "entity_id": "town-07", "text": "The mayor of Millbridge is Noor Granto."}
+{"doc_id": "d000488", "entity_id": "town-07", "text": "Millbridge sits at an elevation of 1808 metres."}
+{"doc_id": "d000489", "entity_id": "town-08", "text": "Kelverton was founded in 2002."}
+{"doc_id": "d000490", "entity_id": "town-08", "text": "Kelverton sits at an elevation of 1808 metres."}
+{"doc_id": "d000491", "entity_id": "town-09", "text": "The mayor of Bramleigh is Felix Rennert."}
+{"doc_id": "d000492", "entity_id": "town-09", "text": "Bramleigh is located in Ost County."}
+{"doc_id": "d000493", "entity_id": "town-09", "text": "Bramleigh sits at an elevation of 707 metres."}
+{"doc_id": "d000494", "entity_id": "company-02", "text": "The chief executive of Corvane Holdings is Noor Granto."}
+{"doc_id": "d000495", "entity_id": "company-02", "text": "Corvane Holdings is headquartered in Fernfield."}
+{"doc_id": "d000496", "entity_id": "company-03", "text": "The chief executive of Corvale Holdings is Ines Nandakumar."}
+{"doc_id": "d000497", "entity_id": "company-03", "text": "Corvale Holdings employs 21537 people."}
+{"doc_id": "d000498", "entity_id": "company-03", "text": "The flagship product of Corvale Holdings is the Alder Chair."}
+{"doc_id": "d000499", "entity_id": "company-04", "text": "The chief executive of Norvanta Systems is Lena Lindqvist."}
+{"doc_id": "d000500", "entity_id": "company-04", "text": "Norvanta Systems employs 9985 people."}
+{"doc_id": "d000501", "entity_id": "company-04", "text": "The flagship product of Norvanta Systems is the Lumen Desk."}
+{"doc_id": "d000502", "entity_id": "company-05", "text": "Helixora Labs is headquartered in Alderby."}
+{"doc_id": "d000503", "entity_id": "company-06", "text": "Quantia Group employs 21537 people."}
+{"doc_id": "d000504", "entity_id": "company-06", "text": "Quantia Group was founded in 2012."}
+{"doc_id": "d000505", "entity_id": "company-06", "text": "The flagship product of Quantia Group is the Nimbus Shelf."}
+{"doc_id": "d000506", "entity_id": "company-07", "text": "Bellmere Foods employs 6146 people."}
+{"doc_id": "d000507", "entity_id": "company-07", "text": "Bellmere Foods is headquartered in Inverstead."}
+{"doc_id": "d000508", "entity_id": "company-07", "text": "The flagship product of Bellmere Foods is the Lumen Heater."}
+{"doc_id": "d000509", "entity_id": "company-08", "text": "The chief executive of Ostara Energy is Ulf Solberg."}
+{"doc_id": "d000510", "entity_id": "company-09", "text": "The chief executive of Trivane Logistics is Sara Granto."}
+{"doc_id": "d000511", "entity_id": "company-09", "text": "Trivane Logistics was founded in 2012."}
+{"doc_id": "d000512", "entity_id": "company-09", "text": "Trivane Logistics is headquartered in Bramleigh."}
+{"doc_id": "d000513", "entity_id": "company-09", "text": "The flagship product of Trivane Logistics is the Kelvin Chair."}
+{"doc_id": "d000514", "entity_id": "product-03", "text": "The Juniper Chair is priced at 1831 US dollars."}
+{"doc_id": "d000515", "entity_id": "product-03", "text": "The Juniper Chair was released in 2018."}
+{"doc_id": "d000516", "entity_id": "product-03", "text": "The Juniper Chair belongs to the heating category."}
+{"doc_id": "d000517", "entity_id": "product-04", "text": "The Juniper Table is priced at 1831 US dollars."}
+{"doc_id": "d000518", "entity_id": "product-04", "text": "The Juniper Table weighs 6332 grams."}
+{"doc_id": "d000519", "entity_id": "product-04", "text": "The Juniper Table belongs to the audio category."}
+{"doc_id": "d000520", "entity_id": "product-05", "text": "The Nimbus Kettle is priced at 1552 US dollars."}
+{"doc_id": "d000521", "entity_id": "product-05", "text": "The Nimbus Kettle was released in 2015."}
+{"doc_id": "d000522", "entity_id": "product-06", "text": "The Aero Mug is priced at 1732 US dollars."}
+{"doc_id": "d000523", "entity_id": "product-06", "text": "The Aero Mug belongs to the furniture category."}
+{"doc_id": "d000524", "entity_id": "product-07", "text": "The Tempo Clock was released in 2020."}
+{"doc_id": "d000525", "entity_id": "product-08", "text": "The Lumen Desk was released in 2015."}
+{"doc_id": "d000526", "entity_id": "product-08", "text": "The Lumen Desk weighs 5766 grams."}
+{"doc_id": "d000527", "entity_id": "product-08", "text": "The Lumen Desk belongs to the audio category."}
+{"doc_id": "d000528", "entity_id": "product-09", "text": "The Orbit Fan belongs to the heating category."}
+{"doc_id": "d000529", "entity_id": "person-01", "text": "Ulf Korholm's occupation is listed as farmer."}
+{"doc_id": "d000530", "entity_id": "person-01", "text": "Ulf Korholm was born in 1979."}
+{"doc_id": "d000531", "entity_id": "person-02", "text": "Rhea Wexford's hometown is Millbrook."}
+{"doc_id": "d000532", "entity_id": "person-03", "text": "Aiko Granto's occupation is listed as engineer."}
+{"doc_id": "d000533", "entity_id": "person-03", "text": "Aiko Granto was born in 1975."}
+{"doc_id": "d000534", "entity_id": "person-03", "text": "Aiko Granto is employed by Ostara Energy."}
+{"doc_id": "d000535", "entity_id": "person-04", "text": "Maren Solberg was born in 1975."}
+{"doc_id": "d000536", "entity_id": "person-04", "text": "Maren Solberg's hometown is Alderbury."}
+{"doc_id": "d000537", "entity_id": "person-04", "text": "Maren Solberg is employed by Ostara Energy."}
+{"doc_id": "d000538", "entity_id": "person-04", "text": "Maren Solberg works in the field of oncology."}
+{"doc_id": "d000539", "entity_id": "person-05", "text": "Tomas Lindqvist was born in 1958."}
+{"doc_id": "d000540", "entity_id": "person-05", "text": "Tomas Lindqvist's hometown is Alderby."}
+{"doc_id": "d000541", "entity_id": "person-05", "text": "Tomas Lindqvist works in the field of linguistics."}
+{"doc_id": "d000542", "entity_id": "person-06", "text": "Sara Lindqvist's occupation is listed as engineer."}
+{"doc_id": "d000543", "entity_id": "person-06", "text": "Sara Lindqvist's hometown is Millbrook."}
+{"doc_id": "d000544", "entity_id": "person-06", "text": "Sara Lindqvist works in the field of robotics."}
+{"doc_id": "d000545", "entity_id": "person-08", "text": "Elias Vane is employed by Trivane Logistics."}
+{"doc_id": "d000546", "entity_id": "person-08", "text": "Elias Vane works in the field of robotics."}
+{"doc_id": "d000547", "entity_id": "person-09", "text": "Noor Haddad was born in 1965."}
+{"doc_id": "d000548", "entity_id": "person-09", "text": "Noor Haddad works in the field of hydrology."}

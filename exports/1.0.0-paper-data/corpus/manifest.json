@@ -1,0 +1,33 @@
+{
+  "control_entities": [
+    "town-01",
+    "company-01",
+    "product-01"
+  ],
+  "corpus_hash": "f3ad76ff591631f6673084ec059777e2bf8c68790ab13ba945d5df781452da28",
+  "corpus_version": "1.0.0",
+  "counts": {
+    "documents_distractor": 72,
+    "documents_near_miss": 80,
+    "documents_profile": 36,
+    "documents_single": 360,
+    "documents_total": 548,
+    "entities": 36,
+    "facts": 180,
+    "near_miss_pairs": 80,
+    "near_name_pairs": 7,
+    "questions_a": 120,
+    "questions_b": 80,
+    "questions_c": 60,
+    "questions_d": 60,
+    "questions_total": 320
+  },
+  "file_hashes": {
+    "documents.jsonl": "21be5452920fcbfd62836fd7f450ddd3bb47f216aa0094f5b4b46988ecc9a982",
+    "labels.jsonl": "33b4d60eb7dd34dcec80fe7984d409d20e19df8df722c13d04981e83c271e6b0",
+    "questions.jsonl": "57e881c883e9d3b6af9dde3d4b8b5413c956baf5de239a936006b05695b07f84",
+    "truth_table.json": "7b6b5bd44cd0af5849ba1460d625f4a2ee137dcb7f2efbc8605e5eda4d99f220"
+  },
+  "generated_by": "citation_faithfulness.corpus",
+  "seed": 20261225
+}

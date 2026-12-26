@@ -1,0 +1,107 @@
+{
+  "cells_by_section": {
+    "manifest": 6,
+    "pack": 739,
+    "pack_detail": {
+      "answers_scored": 1,
+      "by_arm": 117,
+      "by_arm_stratum": 324,
+      "by_stratum": 108,
+      "chain_problems": 4,
+      "checkers": 66,
+      "claim_truth": 21,
+      "corpus_hash": 1,
+      "cost": 26,
+      "generation_failure_artefacts": 1,
+      "generation_failures": 1,
+      "overall": 39,
+      "probes": 30
+    },
+    "results_md": 140,
+    "results_md_detail": {
+      "abstention_table": 12,
+      "arms_table": 21,
+      "checker_table": 18,
+      "cost_lines": 23,
+      "header": 3,
+      "probe_intro": 3,
+      "probe_table": 12,
+      "stratum_table": 48
+    }
+  },
+  "cells_compared": 885,
+  "chains": {
+    "answers": [],
+    "checkers": [],
+    "probes_pad": [],
+    "probes_pad_checkers": [],
+    "probes_swap": [],
+    "probes_swap_checkers": []
+  },
+  "chains_all_valid": true,
+  "corpus_hash": "f3ad76ff591631f6673084ec059777e2bf8c68790ab13ba945d5df781452da28",
+  "derived": {
+    "per_arm_cost": {
+      "G0": {
+        "generation_tokens": 110015,
+        "tokens_per_verified_claim": 418.3079847908745,
+        "verified_claims": 263
+      },
+      "G1": {
+        "generation_tokens": 116879,
+        "tokens_per_verified_claim": 467.516,
+        "verified_claims": 250
+      },
+      "G2": {
+        "generation_tokens": 49594,
+        "tokens_per_verified_claim": null,
+        "verified_claims": 0
+      }
+    }
+  },
+  "digests": [
+    "367f8577c5bed4ca5fd016207ce7b069010734f599fd717d8833444373a9a318"
+  ],
+  "discrepancies": [],
+  "manifest_checks": [
+    {
+      "name": "probes_manifest.swap.answers",
+      "ok": true,
+      "recomputed": 2,
+      "saved": 2
+    },
+    {
+      "name": "probes_manifest.swap.planted_pairs",
+      "ok": true,
+      "recomputed": 10,
+      "saved": 10
+    },
+    {
+      "name": "probes_manifest.swap.no_swap_possible",
+      "ok": true,
+      "recomputed": 358,
+      "saved": 358
+    },
+    {
+      "name": "probes_manifest.pad.answers",
+      "ok": true,
+      "recomputed": 360,
+      "saved": 360
+    },
+    {
+      "name": "probes_manifest.pad.planted_pairs",
+      "ok": true,
+      "recomputed": 386,
+      "saved": 386
+    },
+    {
+      "name": "probes_manifest.base_answers_vs_campaign",
+      "ok": true,
+      "recomputed": 360,
+      "saved": 360
+    }
+  ],
+  "model_names": [
+    "qwen3-vl:8b-instruct"
+  ]
+}
