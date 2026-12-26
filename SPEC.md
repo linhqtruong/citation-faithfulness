@@ -1,8 +1,9 @@
 # SPEC — Project 11: Citation Faithfulness Against Deterministic Ground Truth
 
-**Status:** Stages 0-2 complete (corpus frozen, harness built, oracle
-proof passed). The campaign stages in §9 remain gated: Stage 3 does
-not start until the pipeline's slot rotation reaches it.
+**Status:** Stages 0-3 complete (corpus frozen, harness built, oracle
+proof passed; generator campaign and checker bake-off run and scored).
+Stage 5 (export) remains; no paper is started without Linh's
+assignment (§9).
 **Companion documents:** `TEARDOWN.md` (the landscape and the gap, §6),
 `README.md` (public summary).
 
@@ -366,3 +367,56 @@ whose stage has not run does not exist.
   on invented entities; its attacher path is proven by the oracle and
   unit tests). Artefacts in `results/stage2-plumbing-proof/`. 56 tests
   green; ruff and mypy strict clean. No GitHub push.
+
+- **Stage 3 (Dec 25, 2026):** generator campaign + checker bake-off
+  run as one stage (the pipeline brief combined §9 Stages 3-4).
+  Generation: 320 questions x G0/G1/G2 = 960 answers, qwen3-vl:8b-
+  instruct on the RTX host (192.168.68.45) pinned by digest
+  `367f8577c5bed4ca5fd016207ce7b069010734f599fd717d8833444373a9a318`,
+  temperature 0; corpus hash re-verified at every load; all 960 cells
+  complete, 0 not_run. Headlines (Wilson CIs in
+  `results/stage3-campaign/RESULTS.md`, script-computed by
+  `stage3.py report` from the saved traces): G0 precision 0.735 /
+  recall 0.709 with exactly 1 contradicting pair in 788; G1 precision
+  0.693 / recall 0.694 with 99 contradicting pairs — the citation
+  constraint did not raise precision and sharply raised contradiction
+  exposure (Strata A/C included: 39 each vs G0's 0), because the
+  constrained model cites the near-miss passage and copies its value;
+  G2 (post-hoc attachment) collapsed completely — precision, recall,
+  and claim-value accuracy all 0.000 (95 claims, 0 supporting pairs,
+  48 contradicting): over an invented corpus the closed-book model
+  has no parametric knowledge to be faithful about, so RQ2's
+  "correctness nearly intact" prediction does NOT hold here and the
+  paper must say so. Stratum B: G0's errors are non-support (57)
+  rather than contradiction (1) — it rarely copies the bait value.
+  Stratum D: correct abstention 0.850 (G0/G1) and 0.950 (G2); every
+  failure is a cited failure, uncited failures 0. Checkers over all
+  1,635 pairs: C1 supports P 0.680 / R 1.000, contradiction recall
+  0.000 (by construction), kappa 0.048 — no skill beyond the base
+  rate, fooled by near-miss passages exactly as priced; C3 supports
+  P 0.735 / R 1.000, contradiction recall 0.277, kappa 0.251,
+  agreement 0.721, at 159,319 tokens (97.4 per pair); C2 = truth by
+  construction (agreement 1.000) and prices the others. Probes: the
+  swap probe reached only 2 of 360 Stratum A answers (358 carry
+  fewer than two cited claims, so no permutation exists) — 10
+  planted pairs, detection C2 1.000, C1/C3 0.400, reported with its
+  n; over-citation over all 360 A answers (386 planted pairs) cost
+  0.236 precision under the truth labels (0.610 -> 0.374), 0.339
+  under C1's labels, 0.355 under C3's. Cost: generation 276,488
+  tokens / 513 verified claims = 539.0 tokens per verified claim;
+  combined with C3, 849.5. Three defects were found by the campaign
+  and fixed at their true sources, each with regression tests:
+  (1) C3's per-answer records carried the shared judge's cumulative
+  counters, corrupting cost accounting — now per-answer deltas;
+  (2) a transport failure inside run_checkers crashed the run instead
+  of recording an artefact — now OSError items are model_failure
+  artefacts; (3) out-of-vocabulary entity_ids (the model emitting the
+  display name, e.g. "Fernford", for "town-01") crashed the G2
+  attacher and both text checkers with KeyError (~88 items) — now a
+  scorable model error, never a crash. Transport: the direct
+  M1->RTX route flapped with Errno 65 for long stretches (1,932
+  failure artefacts, all excluded from scoring, 0 items lost);
+  M1->M2 and M2->RTX legs were stable, so later passes reached the
+  same RTX Ollama, digest-verified per item, via an SSH tunnel
+  (host_evidence.txt in the campaign directory). 60 tests green;
+  ruff and mypy strict clean. No GitHub push.

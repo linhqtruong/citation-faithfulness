@@ -5,12 +5,18 @@ support the claims they are attached to — measured against ground truth
 that is true **by construction**, with no model anywhere in the truth
 pipeline.
 
-**Status:** Stage 2 complete. Corpus v1.0.0 is frozen (SPEC §12) and
-the harness is built and proven: the Stage 2 oracle proof reproduces
-44/44 hand-computed score cells exactly from saved traces, and a
-12-item real-model plumbing proof (RTX host, digest-pinned) is saved
-under `results/stage2-plumbing-proof/`. The Stage 3 campaign remains
-gated (SPEC §9); no campaign numbers exist yet.
+**Status:** Stage 3 complete. The generator campaign (320 questions
+x G0/G1/G2, digest-pinned local model) and the checker bake-off are
+run and scored; the full script-computed results are in
+`results/stage3-campaign/RESULTS.md`. Headlines: vanilla RAG reaches
+citation precision 0.735 with almost no contradictions (1 of 788
+pairs); citation-constrained prompting does not help and multiplies
+contradictions (99 pairs) by copying near-miss values; post-hoc
+citation attachment collapses entirely (precision, recall, and
+claim-value accuracy all 0.000 over an invented corpus); the lexical
+checker has no skill beyond the base rate (kappa 0.048, contradiction
+recall 0 by construction) and the LLM judge catches only 27.7% of
+contradictions at 97 tokens per pair. Stage 5 (export) remains.
 
 ## What this project measures
 
@@ -166,7 +172,7 @@ src/citation_faithfulness/
     metrics.py   support precision/recall, F1, detection rates, Wilson intervals
 tests/           known-answer tests for the metrics module
 corpus/          (Stage 1) frozen corpus versions with manifests
-results/         run artefacts and exported score packs (Stage 2 proofs; Stages 3-5 to come)
+results/         run artefacts and exported score packs (Stage 2 proofs; Stage 3 campaign + probes; Stage 5 to come)
 ```
 
 ## Roadmap
@@ -176,8 +182,8 @@ results/         run artefacts and exported score packs (Stage 2 proofs; Stages 
 | 0 | Teardown, SPEC, scaffold, metrics | tests green |
 | 1 | Corpus v1.0.0 freeze | manifest verifies; leak scan clean |
 | 2 | Harness + oracle proof | scripted outputs reproduce hand-computed scores exactly (done: 44/44 cells) |
-| 3 | Generator campaign (G0/G1/G2 × strata A–D) | corpus hash re-verified; cells complete or recorded not_run |
-| 4 | Checker bake-off + swap/padding probes | probe labels verified by the decider before scoring |
+| 3 | Generator campaign (G0/G1/G2 × strata A–D) | corpus hash re-verified; cells complete or recorded not_run (done: 960/960, `results/stage3-campaign/`) |
+| 4 | Checker bake-off + swap/padding probes | probe labels verified by the decider before scoring (done with Stage 3; swap probe reached 2/360 A answers — reported with its n) |
 | 5 | Export + paper data pack | figures drawn only from committed score files |
 
 ## Integrity rules (summary; SPEC §10 is normative)

@@ -383,6 +383,11 @@ def render_results_md(pack: dict[str, Any], header: dict[str, Any]) -> str:
         f"Corpus: v1.0.0, hash `{pack['corpus_hash']}` (re-verified at load).",
         f"Generator and judge: {header.get('model')} on {header.get('host')}, "
         f"digest `{header.get('digest')}`, temperature 0.",
+        "Transport note: the serving Ollama is the RTX host's "
+        "(192.168.68.45); the direct M1 route flapped mid-campaign and "
+        "later passes reached the same server, digest-verified per "
+        "item, through an SSH tunnel (manifest host strings show the "
+        "tunnel endpoint). See host_evidence.txt in this directory.",
         f"Answers scored: {pack['answers_scored']}; generation transport/parse "
         f"failure artefacts recorded and excluded: "
         f"{pack.get('generation_failure_artefacts', len(pack['generation_failures']))} "
