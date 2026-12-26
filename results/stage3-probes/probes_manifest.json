@@ -1,0 +1,14 @@
+{
+  "base_answers": 360,
+  "corpus_hash": "f3ad76ff591631f6673084ec059777e2bf8c68790ab13ba945d5df781452da28",
+  "pad": {
+    "answers": 360,
+    "planted_pairs": 386
+  },
+  "seed_base": 20261225,
+  "swap": {
+    "answers": 2,
+    "no_swap_possible": 358,
+    "planted_pairs": 10
+  }
+}

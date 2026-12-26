@@ -300,9 +300,7 @@ def full_scores(
             "tokens_per_verified_pair": (entry["tokens"] / tp if tp else None),
         }
     verified_claims = sum(1 for s in scores for v in s.claim_verdicts if v.supported)
-    truth_table = json.loads(
-        (corpus.corpus_dir / "truth_table.json").read_text(encoding="utf-8")
-    )
+    truth_table = json.loads((corpus.corpus_dir / "truth_table.json").read_text(encoding="utf-8"))
     true_triples = {
         Triple(entity_id=entity_id, attribute=attribute, value=value)
         for entity_id, record in truth_table["entities"].items()
